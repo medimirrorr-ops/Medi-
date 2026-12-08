@@ -1,0 +1,36 @@
+# secrets
+.env
+**/.env
+.env.*
+**/.env.*
+!.env.example
+!**/.env.example
+# python
+**/.venv/
+**/__pycache__/
+ml/out_smoke/
+ml/out/
+*.pt
+# node
+node_modules/
+.next/
+.expo/
+# generated
+apps/web/public/ort/
+apps/web/public/model/
+apps/web/e2e/screenshots/
+apps/web/test-results/
+apps/web/playwright-report/
+apps/web/tsconfig.tsbuildinfo
+services/api/*.db
+ml/data/
+ml/runs/
+services/api/uploads/
+services/api/.e2e/
+
+# local tools and build output
+.claude/settings.local.json
+apps/web/.next-e2e/
+**/*.db
+**/*.sqlite
+.claude/

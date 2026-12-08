@@ -1,0 +1,16 @@
+import { chromium, devices } from '@playwright/test';
+const b = await chromium.launch();
+const ctx = await b.newContext({ ...devices['Pixel 7'] });
+const p = await ctx.newPage();
+await p.addInitScript(() => { window.__log = []; addEventListener('scroll', () => window.__log.push(Math.round(performance.now()) + ':' + Math.round(scrollY))); });
+await p.goto('http://localhost:3000/', { waitUntil: 'load' });
+await p.waitForTimeout(3000);
+await p.evaluate(() => scrollTo(0, 120)); await p.waitForTimeout(800);
+await p.evaluate(() => scrollTo(0, 0)); await p.waitForTimeout(800);
+await p.evaluate(() => (window.__mark = window.__log.length));
+await p.waitForTimeout(35000);
+console.log('after idle at top:', await p.evaluate(() => window.__log.slice(window.__mark)), 'scrollY', await p.evaluate(() => scrollY));
+console.log('install popup present:', await p.locator('[data-testid*="install"]').count(), await p.evaluate(() => [...document.querySelectorAll('[data-testid]')].map(e=>e.dataset.testid).filter(t=>/install|pwa|update/.test(t))));
+const sw = await p.evaluate(async () => !!(await navigator.serviceWorker?.getRegistration()));
+console.log('sw registered', sw);
+await b.close();

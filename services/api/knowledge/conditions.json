@@ -1,0 +1,1862 @@
+{
+ "about": "MediMirror skin knowledge base (plan v7, phase 2). Short descriptions written in our own words from facts in Roxburgh's Common Skin Diseases, 17th ed. (R. Marks, Arnold 2003); no text, tables or pictures are copied. No medicines or doses on purpose. Status: NOT YET REVIEWED BY A DOCTOR. Used only by Sahayak, always as general information and never as a diagnosis. Urgency: emergency = call 108/112 now; soon = see a doctor within a few days; doctor = see a doctor when you can; watch = usually harmless, see a doctor if it changes or worries you.",
+ "version": "2026-12-08",
+ "reviewed": false,
+ "conditions": [
+  {
+   "id": "ringworm_body",
+   "urgency": "doctor",
+   "contagious": "yes",
+   "names_en": [
+    "ringworm",
+    "tinea",
+    "tinea corporis",
+    "fungal infection",
+    "fungal rash",
+    "itchy ring"
+   ],
+   "names_hi": [
+    "दाद",
+    "दाद खाज",
+    "फंगल इन्फेक्शन",
+    "गोल चकत्ता",
+    "daad",
+    "dad",
+    "दाद खुजली"
+   ],
+   "en": {
+    "what": "A fungus infection of the top layer of the skin. It is very common and spreads by touch, shared towels, clothes and pets.",
+    "looks": "Itchy, red, scaly patches with a clear raised edge. The middle often clears, so it looks like a ring.",
+    "when": "See a doctor if it spreads, keeps coming back, or is on the face, groin or scalp. A scraping of the scales can confirm it.",
+    "tips": "Do not share towels or clothes. Creams bought from a shop without a doctor's advice, especially mixed creams, can hide it and make it spread."
+   },
+   "hi": {
+    "what": "त्वचा की ऊपरी परत में फंगस का संक्रमण। यह बहुत आम है और छूने, एक ही तौलिया, कपड़े या पालतू जानवरों से फैलता है।",
+    "looks": "खुजली वाले लाल, पपड़ीदार चकत्ते जिनका किनारा उभरा और साफ़ दिखता है। बीच का हिस्सा अक्सर साफ़ हो जाता है, इसलिए यह गोल छल्ले जैसा दिखता है।",
+    "when": "अगर यह फैल रहा है, बार-बार लौटता है, या चेहरे, जांघ के जोड़ या सिर पर है, तो डॉक्टर को दिखाएँ।",
+    "tips": "तौलिया और कपड़े साझा न करें। डॉक्टर की सलाह के बिना दुकान से ली गई क्रीम, ख़ासकर मिली-जुली क्रीम, इसे छिपाकर और फैला सकती है।"
+   },
+   "look_alikes": [
+    "eczema_discoid",
+    "psoriasis"
+   ],
+   "source": "ch. 4, pp. 39–43",
+   "pic": "ring"
+  },
+  {
+   "id": "ringworm_groin",
+   "urgency": "doctor",
+   "contagious": "yes",
+   "names_en": [
+    "jock itch",
+    "tinea cruris",
+    "groin itch",
+    "groin rash"
+   ],
+   "names_hi": [
+    "जांघ में दाद",
+    "जांघ की खुजली",
+    "जोड़ में खुजली",
+    "गुप्तांग के पास दाद"
+   ],
+   "en": {
+    "what": "Ringworm of the groin and inner thighs, caused by a fungus. Most common in young men and in hot, humid weather.",
+    "looks": "Very itchy red patches with a sharp, scaly edge on the inner thighs, often spreading downwards. Usually not the same on both sides.",
+    "when": "See a doctor, especially if it keeps coming back. A rash in the same place that is equal on both sides and has no sharp edge may be something else.",
+    "tips": "Keep the area dry, wear loose cotton underwear, and treat athlete's foot too if you have it."
+   },
+   "hi": {
+    "what": "जांघ के जोड़ और भीतरी जांघों का दाद, जो फंगस से होता है। जवान पुरुषों में और गर्म, नम मौसम में ज़्यादा होता है।",
+    "looks": "भीतरी जांघों पर बहुत खुजली वाले लाल चकत्ते जिनका किनारा तेज़ और पपड़ीदार होता है।",
+    "when": "डॉक्टर को दिखाएँ, ख़ासकर अगर यह बार-बार होता है।",
+    "tips": "जगह को सूखा रखें, ढीले सूती अंडरवियर पहनें।"
+   },
+   "look_alikes": [
+    "seb_derm",
+    "psoriasis"
+   ],
+   "source": "ch. 4, p. 40; ch. 8, pp. 115–116",
+   "pic": "ring"
+  },
+  {
+   "id": "athletes_foot",
+   "urgency": "doctor",
+   "contagious": "yes",
+   "names_en": [
+    "athlete's foot",
+    "tinea pedis",
+    "foot fungus",
+    "itchy toes",
+    "cracked between toes"
+   ],
+   "names_hi": [
+    "पैर की उंगलियों में खुजली",
+    "पैरों का दाद",
+    "उंगलियों के बीच सफ़ेद गलना"
+   ],
+   "en": {
+    "what": "A fungus infection of the feet, often caught in shared bathrooms and made worse by closed, damp shoes.",
+    "looks": "White, soggy, peeling skin between the toes (often the 4th and 5th), or red scaly soles, or itchy small blisters on the sides of the feet.",
+    "when": "See a doctor if it does not settle, if the skin cracks and becomes painful or red, or if you have diabetes.",
+    "tips": "Dry well between the toes and wear open or breathable footwear when you can."
+   },
+   "hi": {
+    "what": "पैरों में फंगस का संक्रमण, जो अक्सर साझा बाथरूम से लगता है और बंद, गीले जूतों से बढ़ता है।",
+    "looks": "पैर की उंगलियों के बीच सफ़ेद, गली हुई, उखड़ती त्वचा, या लाल पपड़ीदार तलवे, या पैर के किनारों पर छोटे खुजली वाले छाले।",
+    "when": "अगर ठीक न हो, त्वचा फटकर दर्द या लाली हो, या आपको डायबिटीज़ है, तो डॉक्टर को दिखाएँ।",
+    "tips": "उंगलियों के बीच अच्छी तरह सुखाएँ और जब हो सके खुले जूते-चप्पल पहनें।"
+   },
+   "look_alikes": [
+    "eczema_contact"
+   ],
+   "source": "ch. 4, p. 40",
+   "pic": "plaque"
+  },
+  {
+   "id": "scalp_ringworm",
+   "urgency": "doctor",
+   "contagious": "yes",
+   "names_en": [
+    "scalp ringworm",
+    "tinea capitis",
+    "patchy hair loss in child",
+    "bald patch child scaly"
+   ],
+   "names_hi": [
+    "सिर का दाद",
+    "बच्चे के सिर पर गंजा पपड़ीदार दाग"
+   ],
+   "en": {
+    "what": "Ringworm of the scalp, seen mainly in children. It spreads through shared combs, caps and pets.",
+    "looks": "Scaly, pink patches on the scalp with broken hairs and hair loss. Sometimes a painful, swollen, pus-filled lump.",
+    "when": "See a doctor: creams alone usually do not reach it, and a swollen lump can leave a scar.",
+    "tips": "Do not share combs, brushes or caps until a doctor has checked it."
+   },
+   "hi": {
+    "what": "सिर की त्वचा का दाद, जो ज़्यादातर बच्चों में होता है। यह साझा कंघी, टोपी और पालतू जानवरों से फैलता है।",
+    "looks": "सिर पर पपड़ीदार गुलाबी दाग, टूटे बाल और बाल झड़ना। कभी-कभी दर्द वाली, सूजी, मवाद भरी गांठ।",
+    "when": "डॉक्टर को दिखाएँ: सिर्फ़ क्रीम से यह अक्सर ठीक नहीं होता, और सूजी गांठ से निशान रह सकता है।",
+    "tips": "डॉक्टर के देखने तक कंघी, ब्रश या टोपी साझा न करें।"
+   },
+   "look_alikes": [
+    "alopecia_areata",
+    "seb_derm"
+   ],
+   "source": "ch. 4, p. 41; ch. 18, p. 273",
+   "pic": "hair"
+  },
+  {
+   "id": "nail_fungus",
+   "urgency": "doctor",
+   "contagious": "sometimes",
+   "names_en": [
+    "nail fungus",
+    "fungal nail",
+    "tinea unguium",
+    "thick yellow toenail",
+    "onychomycosis"
+   ],
+   "names_hi": [
+    "नाखून का फंगस",
+    "मोटा पीला नाखून",
+    "नाखून सड़ना"
+   ],
+   "en": {
+    "what": "A fungus infection of the nail, much more common in toenails, often together with athlete's foot.",
+    "looks": "Thick, crumbly, yellow-white or brownish nails, lifting from the nail bed with debris underneath.",
+    "when": "See a doctor. Psoriasis can look the same, so a nail clipping test helps. Treatment takes months.",
+    "tips": "Keep feet dry and treat any athlete's foot."
+   },
+   "hi": {
+    "what": "नाखून में फंगस का संक्रमण, पैरों के नाखूनों में कहीं ज़्यादा, अक्सर पैरों के दाद के साथ।",
+    "looks": "मोटे, भुरभुरे, पीले-सफ़ेद या भूरे नाखून जो अपनी जगह से उठ जाते हैं और नीचे गंदगी जमा होती है।",
+    "when": "डॉक्टर को दिखाएँ। सोरायसिस भी ऐसा दिख सकता है। इलाज में कई महीने लगते हैं।",
+    "tips": "पैर सूखे रखें।"
+   },
+   "look_alikes": [
+    "psoriasis"
+   ],
+   "source": "ch. 4, p. 41; ch. 18, pp. 276–278",
+   "pic": "nail"
+  },
+  {
+   "id": "tinea_versicolor",
+   "urgency": "watch",
+   "contagious": "no",
+   "names_en": [
+    "pityriasis versicolor",
+    "tinea versicolor",
+    "white patches on chest",
+    "light patches back",
+    "fungal patches chest"
+   ],
+   "names_hi": [
+    "छाती पर सफ़ेद धब्बे",
+    "पीठ पर हल्के धब्बे",
+    "सेहुआ",
+    "सेहुआं"
+   ],
+   "en": {
+    "what": "A harmless overgrowth of a yeast that normally lives on the skin. Common in young adults, sweat and hot weather.",
+    "looks": "Many small, slightly scaly patches on the chest, back and neck, lighter or darker than the skin. Pale marks can stay for a while after it is gone.",
+    "when": "See a doctor to confirm it and for treatment. Pale patches that lose feeling are different and need a doctor soon.",
+    "tips": "It often comes back in summer."
+   },
+   "hi": {
+    "what": "त्वचा पर रहने वाले एक यीस्ट का बढ़ जाना, जो नुकसानदेह नहीं है। जवान लोगों में, पसीने और गर्मी में आम।",
+    "looks": "छाती, पीठ और गर्दन पर कई छोटे, हल्के पपड़ीदार धब्बे, जो त्वचा से हल्के या गहरे होते हैं।",
+    "when": "पक्का करने और इलाज के लिए डॉक्टर को दिखाएँ। जिन हल्के धब्बों में सुन्नपन हो, वे अलग हैं और जल्दी डॉक्टर को दिखाएँ।",
+    "tips": "यह अक्सर गर्मियों में लौट आता है।"
+   },
+   "look_alikes": [
+    "vitiligo",
+    "leprosy"
+   ],
+   "source": "ch. 4, pp. 37–39; ch. 20, p. 299",
+   "pic": "light"
+  },
+  {
+   "id": "candida_folds",
+   "urgency": "doctor",
+   "contagious": "no",
+   "names_en": [
+    "candida",
+    "thrush",
+    "yeast infection skin",
+    "rash in skin folds",
+    "intertrigo",
+    "rash under breasts"
+   ],
+   "names_hi": [
+    "कैंडिडा",
+    "मुँह में छाले सफ़ेद",
+    "त्वचा की सिलवटों में लाल दाने",
+    "स्तन के नीचे खुजली"
+   ],
+   "en": {
+    "what": "A yeast infection of moist places: skin folds, the mouth (white patches) or the genitals. More common with diabetes, after antibiotics, in babies and in people who are overweight.",
+    "looks": "Red, moist, sore skin in folds, often with small spots around the edge; white patches inside the mouth.",
+    "when": "See a doctor, especially if it keeps coming back: it can be a sign of diabetes.",
+    "tips": "Keep folds clean and dry."
+   },
+   "hi": {
+    "what": "नम जगहों का यीस्ट संक्रमण: त्वचा की सिलवटें, मुँह (सफ़ेद दाग) या गुप्तांग। डायबिटीज़, एंटीबायोटिक के बाद, शिशुओं और ज़्यादा वज़न वालों में ज़्यादा।",
+    "looks": "सिलवटों में लाल, नम, दुखती त्वचा, किनारों पर छोटे दाने; मुँह के अंदर सफ़ेद दाग।",
+    "when": "डॉक्टर को दिखाएँ, ख़ासकर अगर बार-बार होता है: यह डायबिटीज़ का संकेत हो सकता है।",
+    "tips": "सिलवटें साफ़ और सूखी रखें।"
+   },
+   "look_alikes": [
+    "ringworm_groin",
+    "seb_derm"
+   ],
+   "source": "ch. 4, p. 43",
+   "pic": "redness"
+  },
+  {
+   "id": "impetigo",
+   "urgency": "doctor",
+   "contagious": "yes",
+   "names_en": [
+    "impetigo",
+    "school sores",
+    "honey crust",
+    "yellow crust sores"
+   ],
+   "names_hi": [
+    "इम्पेटिगो",
+    "पीली पपड़ी वाले घाव",
+    "बच्चों के चेहरे पर घाव"
+   ],
+   "en": {
+    "what": "A bacterial skin infection, mostly in children, that spreads easily by touch. It can also infect eczema.",
+    "looks": "Red, sore patches, sometimes blisters, covered with golden-yellow crusts, often around the nose and mouth.",
+    "when": "See a doctor within a few days. Rarely it can affect the kidneys afterwards, so get swelling of the face or dark urine checked.",
+    "tips": "Keep the child's towel separate and wash hands often."
+   },
+   "hi": {
+    "what": "त्वचा का बैक्टीरिया संक्रमण, ज़्यादातर बच्चों में, जो छूने से आसानी से फैलता है।",
+    "looks": "लाल, दुखते दाग, कभी-कभी छाले, जिन पर सुनहरी-पीली पपड़ी होती है, अक्सर नाक और मुँह के आसपास।",
+    "when": "कुछ दिनों के अंदर डॉक्टर को दिखाएँ। कभी-कभी बाद में गुर्दों पर असर होता है, इसलिए चेहरे पर सूजन या गहरे रंग का पेशाब हो तो जाँच कराएँ।",
+    "tips": "बच्चे का तौलिया अलग रखें और हाथ बार-बार धोएँ।"
+   },
+   "look_alikes": [
+    "herpes_simplex",
+    "eczema_atopic"
+   ],
+   "source": "ch. 4, p. 44",
+   "pic": "blisters"
+  },
+  {
+   "id": "cellulitis",
+   "urgency": "soon",
+   "contagious": "no",
+   "names_en": [
+    "cellulitis",
+    "erysipelas",
+    "red hot swollen leg",
+    "spreading redness",
+    "skin infection fever"
+   ],
+   "names_hi": [
+    "सेल्युलाइटिस",
+    "लाल गर्म सूजा पैर",
+    "फैलती लाली",
+    "बुखार के साथ त्वचा पर लाली"
+   ],
+   "en": {
+    "what": "A bacterial infection deeper in the skin. It often starts from a crack, ulcer or swollen leg.",
+    "looks": "Red, hot, swollen, painful skin that spreads, often on the leg or face, sometimes with fever and feeling unwell.",
+    "when": "See a doctor the same day or the next. If there is high fever, confusion, or the redness spreads fast, go to a hospital now (108).",
+    "tips": "Draw a pen line around the edge so you can see if it is spreading."
+   },
+   "hi": {
+    "what": "त्वचा के गहरे हिस्से में बैक्टीरिया का संक्रमण। यह अक्सर किसी दरार, घाव या सूजे पैर से शुरू होता है।",
+    "looks": "लाल, गर्म, सूजी, दर्द वाली त्वचा जो फैलती है, अक्सर पैर या चेहरे पर, कभी-कभी बुखार के साथ।",
+    "when": "उसी दिन या अगले दिन डॉक्टर को दिखाएँ। तेज़ बुखार, उलझन या लाली तेज़ी से फैले तो अभी अस्पताल जाएँ (108)।",
+    "tips": "किनारे पर पेन से लकीर बना दें ताकि पता चले कि यह फैल रहा है या नहीं।"
+   },
+   "look_alikes": [
+    "leg_ulcer_venous"
+   ],
+   "source": "ch. 4, pp. 44–45",
+   "pic": "redness"
+  },
+  {
+   "id": "boils",
+   "urgency": "doctor",
+   "contagious": "sometimes",
+   "names_en": [
+    "boil",
+    "boils",
+    "furuncle",
+    "carbuncle",
+    "abscess",
+    "pus lump"
+   ],
+   "names_hi": [
+    "फोड़ा",
+    "फुंसी",
+    "मवाद वाली गांठ",
+    "बालतोड़"
+   ],
+   "en": {
+    "what": "A bacterial infection of a hair root. A carbuncle is a group of boils joined together.",
+    "looks": "A red, tender, painful lump that fills with pus in the middle.",
+    "when": "See a doctor if it is large, on the face, comes with fever, or keeps coming back (this can be a sign of diabetes or of germs living in the nose).",
+    "tips": "Do not squeeze it, especially on the face."
+   },
+   "hi": {
+    "what": "बाल की जड़ में बैक्टीरिया का संक्रमण। कई फोड़े आपस में जुड़ जाएँ तो उसे कार्बंकल कहते हैं।",
+    "looks": "लाल, दबाने पर दुखती, दर्द वाली गांठ जिसके बीच में मवाद भर जाता है।",
+    "when": "अगर यह बड़ा है, चेहरे पर है, बुखार के साथ है, या बार-बार होता है (यह डायबिटीज़ का संकेत हो सकता है), तो डॉक्टर को दिखाएँ।",
+    "tips": "इसे दबाएँ नहीं, ख़ासकर चेहरे पर।"
+   },
+   "look_alikes": [
+    "acne",
+    "epidermoid_cyst"
+   ],
+   "source": "ch. 4, p. 45",
+   "pic": "lump"
+  },
+  {
+   "id": "leprosy",
+   "urgency": "soon",
+   "contagious": "sometimes",
+   "names_en": [
+    "leprosy",
+    "hansen's disease",
+    "numb patch",
+    "pale patch no feeling",
+    "patch without sensation"
+   ],
+   "names_hi": [
+    "कुष्ठ रोग",
+    "कोढ़",
+    "सुन्न दाग",
+    "सुन्न हल्का धब्बा",
+    "बिना एहसास वाला दाग"
+   ],
+   "en": {
+    "what": "A long-lasting bacterial infection of the skin and nerves. It is curable, treatment is free in India, and early treatment prevents disability.",
+    "looks": "One or a few pale or reddish patches with reduced or no feeling (touch, heat, pain); sometimes thickened nerves, weakness or numb hands and feet.",
+    "when": "See a doctor or government health centre soon for any pale patch that has lost feeling.",
+    "tips": "People on treatment soon stop spreading it. There is no reason to hide it or to stay away from family."
+   },
+   "hi": {
+    "what": "त्वचा और नसों का लंबा चलने वाला बैक्टीरिया संक्रमण। यह ठीक हो सकता है, भारत में इलाज मुफ़्त है, और जल्दी इलाज से अपंगता रुकती है।",
+    "looks": "एक या कुछ हल्के या लाल-से धब्बे जिनमें छूने, गर्मी या दर्द का एहसास कम या नहीं होता; कभी-कभी हाथ-पैर सुन्न या कमज़ोर।",
+    "when": "जिस हल्के धब्बे में एहसास न हो, उसके लिए जल्दी डॉक्टर या सरकारी स्वास्थ्य केंद्र जाएँ।",
+    "tips": "इलाज शुरू होने के बाद यह जल्दी फैलना बंद हो जाता है। इसे छिपाने या परिवार से दूर रहने की ज़रूरत नहीं।"
+   },
+   "look_alikes": [
+    "vitiligo",
+    "tinea_versicolor"
+   ],
+   "source": "ch. 4, pp. 48–49",
+   "pic": "light"
+  },
+  {
+   "id": "skin_tb",
+   "urgency": "doctor",
+   "contagious": "sometimes",
+   "names_en": [
+    "skin tuberculosis",
+    "lupus vulgaris",
+    "warty tb",
+    "scrofuloderma",
+    "tb of skin"
+   ],
+   "names_hi": [
+    "त्वचा की टीबी",
+    "त्वचा का क्षय रोग"
+   ],
+   "en": {
+    "what": "Tuberculosis can affect the skin. It grows very slowly over months or years.",
+    "looks": "A slowly growing thick, reddish-brown patch, a warty plaque on hands or knees, or a sore that keeps draining from a lump in the neck.",
+    "when": "See a doctor for any patch or sore that keeps growing for months. A biopsy confirms it; treatment is free under the national TB programme.",
+    "tips": ""
+   },
+   "hi": {
+    "what": "टीबी त्वचा पर भी असर कर सकती है। यह महीनों या सालों में बहुत धीरे बढ़ती है।",
+    "looks": "धीरे बढ़ता मोटा लाल-भूरा दाग, हाथों या घुटनों पर मस्से जैसा दाग, या गर्दन की गांठ से लगातार रिसता घाव।",
+    "when": "जो दाग या घाव महीनों से बढ़ रहा हो, उसके लिए डॉक्टर को दिखाएँ। राष्ट्रीय टीबी कार्यक्रम में इलाज मुफ़्त है।",
+    "tips": ""
+   },
+   "look_alikes": [
+    "psoriasis",
+    "warts"
+   ],
+   "source": "ch. 4, pp. 46–47",
+   "pic": "plaque"
+  },
+  {
+   "id": "herpes_simplex",
+   "urgency": "doctor",
+   "contagious": "yes",
+   "names_en": [
+    "cold sore",
+    "fever blister",
+    "herpes",
+    "herpes simplex",
+    "blisters on lip"
+   ],
+   "names_hi": [
+    "होंठ पर छाले",
+    "बुखार के छाले",
+    "हर्पीज़"
+   ],
+   "en": {
+    "what": "A virus that causes painful small blisters, often on the lips. It stays in the body and can return with fever, sun or stress. Another type affects the genitals.",
+    "looks": "Tingling, then a group of small blisters that crust over and heal in 7 to 14 days.",
+    "when": "See a doctor if it is near the eye, in a newborn, very widespread (especially with eczema), or keeps coming back. Genital sores always need a doctor.",
+    "tips": "Avoid kissing and sharing cups while it is active."
+   },
+   "hi": {
+    "what": "एक वायरस जो छोटे दर्द वाले छाले करता है, अक्सर होंठों पर। यह शरीर में रहता है और बुखार, धूप या तनाव में लौट सकता है।",
+    "looks": "पहले झुनझुनी, फिर छोटे छालों का गुच्छा जिस पर पपड़ी जमती है और 7 से 14 दिन में ठीक होता है।",
+    "when": "अगर यह आँख के पास है, नवजात में है, बहुत फैला है (ख़ासकर एक्ज़िमा के साथ) या बार-बार होता है, तो डॉक्टर को दिखाएँ। गुप्तांग के घाव हमेशा डॉक्टर को दिखाएँ।",
+    "tips": "छाले रहते समय चूमने और कप साझा करने से बचें।"
+   },
+   "look_alikes": [
+    "impetigo",
+    "shingles"
+   ],
+   "source": "ch. 4, pp. 50–51",
+   "pic": "blisters"
+  },
+  {
+   "id": "chickenpox",
+   "urgency": "doctor",
+   "contagious": "yes",
+   "names_en": [
+    "chickenpox",
+    "chicken pox",
+    "varicella",
+    "itchy blisters fever child"
+   ],
+   "names_hi": [
+    "छोटी माता",
+    "चिकनपॉक्स",
+    "माता",
+    "बुखार के साथ छाले"
+   ],
+   "en": {
+    "what": "A common viral illness, mostly in children, that spreads through the air and from the blisters.",
+    "looks": "Fever and feeling unwell, then itchy spots and small blisters, mostly on the face and body, that crust over in 1 to 2 weeks.",
+    "when": "See a doctor for adults, pregnant women, newborns, people with weak immunity, or if there is breathing trouble, drowsiness or a very red, painful spot (call 108 for breathing trouble).",
+    "tips": "Keep away from pregnant women and babies until all blisters have crusted."
+   },
+   "hi": {
+    "what": "एक आम वायरल बीमारी, ज़्यादातर बच्चों में, जो हवा से और छालों से फैलती है।",
+    "looks": "बुखार और कमज़ोरी, फिर खुजली वाले दाने और छोटे छाले, ज़्यादातर चेहरे और शरीर पर, जिन पर 1 से 2 हफ़्ते में पपड़ी जमती है।",
+    "when": "बड़ों, गर्भवती महिलाओं, नवजातों, कमज़ोर इम्युनिटी वालों के लिए, या सांस की तकलीफ़, सुस्ती हो तो डॉक्टर को दिखाएँ (सांस की तकलीफ़ में 108)।",
+    "tips": "सारे छालों पर पपड़ी जमने तक गर्भवती महिलाओं और शिशुओं से दूर रहें।"
+   },
+   "look_alikes": [
+    "insect_bites",
+    "scabies"
+   ],
+   "source": "ch. 4, p. 52",
+   "pic": "blisters"
+  },
+  {
+   "id": "shingles",
+   "urgency": "soon",
+   "contagious": "sometimes",
+   "names_en": [
+    "shingles",
+    "herpes zoster",
+    "zoster",
+    "painful blisters one side",
+    "band of blisters"
+   ],
+   "names_hi": [
+    "दाद-छाजन",
+    "हर्पीज़ ज़ोस्टर",
+    "एक तरफ़ दर्द वाले छाले",
+    "नागिन"
+   ],
+   "en": {
+    "what": "The chickenpox virus waking up again, years later, along one nerve. More common after 50 and with weak immunity. Not caught from others, but the blisters can give chickenpox to someone who never had it.",
+    "looks": "Pain or burning on one side of the body, then a band of red skin with groups of blisters that stays on that one side.",
+    "when": "See a doctor within 1 to 3 days of the rash starting: early treatment helps. Go the same day if it is near the eye.",
+    "tips": "Some people have pain after the rash heals; a doctor can help with that too."
+   },
+   "hi": {
+    "what": "छोटी माता का वायरस सालों बाद एक नस के साथ फिर जाग जाता है। 50 के बाद और कमज़ोर इम्युनिटी में ज़्यादा।",
+    "looks": "शरीर की एक तरफ़ दर्द या जलन, फिर लाल पट्टी पर छालों के गुच्छे जो उसी एक तरफ़ रहते हैं।",
+    "when": "दाने शुरू होने के 1 से 3 दिन के अंदर डॉक्टर को दिखाएँ: जल्दी इलाज से मदद मिलती है। आँख के पास हो तो उसी दिन जाएँ।",
+    "tips": "कुछ लोगों को दाने ठीक होने के बाद भी दर्द रहता है; डॉक्टर उसमें भी मदद कर सकते हैं।"
+   },
+   "look_alikes": [
+    "herpes_simplex"
+   ],
+   "source": "ch. 4, pp. 51–53",
+   "pic": "blisters"
+  },
+  {
+   "id": "warts",
+   "urgency": "watch",
+   "contagious": "yes",
+   "names_en": [
+    "wart",
+    "warts",
+    "verruca",
+    "plantar wart",
+    "genital warts"
+   ],
+   "names_hi": [
+    "मस्सा",
+    "मस्से",
+    "तलवे का मस्सा"
+   ],
+   "en": {
+    "what": "Small growths caused by a virus, spread by contact. Most go away on their own in months to years.",
+    "looks": "Rough, raised, skin-coloured bumps, often with tiny black dots, on hands and feet; flat ones on the face; painful ones on the sole.",
+    "when": "See a doctor if it bleeds, grows fast, is painful, or is on the face or genitals (genital warts always need a doctor). An older person with a new 'wart' should get it checked.",
+    "tips": "Do not pick or cut it; it spreads."
+   },
+   "hi": {
+    "what": "वायरस से होने वाली छोटी गांठें, जो छूने से फैलती हैं। ज़्यादातर महीनों से सालों में अपने आप चली जाती हैं।",
+    "looks": "हाथ-पैरों पर खुरदुरी, उभरी, त्वचा के रंग की गांठें, अक्सर छोटे काले बिंदुओं के साथ; चेहरे पर चपटी; तलवे पर दर्द वाली।",
+    "when": "अगर इससे ख़ून आता है, यह तेज़ी से बढ़ता है, दर्द है, या चेहरे या गुप्तांग पर है, तो डॉक्टर को दिखाएँ।",
+    "tips": "इसे नोचें या काटें नहीं; यह फैलता है।"
+   },
+   "look_alikes": [
+    "seb_keratosis",
+    "scc"
+   ],
+   "source": "ch. 4, pp. 53–55",
+   "pic": "bumps"
+  },
+  {
+   "id": "molluscum",
+   "urgency": "watch",
+   "contagious": "yes",
+   "names_en": [
+    "molluscum",
+    "molluscum contagiosum",
+    "water warts",
+    "pearly bumps with dimple"
+   ],
+   "names_hi": [
+    "मोलस्कम",
+    "बीच में गड्ढे वाले मोती जैसे दाने"
+   ],
+   "en": {
+    "what": "A common viral skin infection, mostly in children, spread by skin contact. It goes away by itself within months.",
+    "looks": "Small, shiny, pearly or pink bumps with a tiny dip in the middle.",
+    "when": "See a doctor if there are very many, if they are on the eyelid or genitals in an adult, or if they become red and sore.",
+    "tips": ""
+   },
+   "hi": {
+    "what": "त्वचा का एक आम वायरल संक्रमण, ज़्यादातर बच्चों में, जो छूने से फैलता है। यह कुछ महीनों में अपने आप चला जाता है।",
+    "looks": "छोटे, चमकीले, मोती जैसे या गुलाबी दाने जिनके बीच में छोटा गड्ढा होता है।",
+    "when": "अगर बहुत ज़्यादा हैं, बड़ों में पलक या गुप्तांग पर हैं, या लाल और दर्द वाले हो जाएँ, तो डॉक्टर को दिखाएँ।",
+    "tips": ""
+   },
+   "look_alikes": [
+    "warts"
+   ],
+   "source": "ch. 4, pp. 55–56",
+   "pic": "bumps"
+  },
+  {
+   "id": "scabies",
+   "urgency": "doctor",
+   "contagious": "yes",
+   "names_en": [
+    "scabies",
+    "itching at night",
+    "family itching",
+    "itch between fingers",
+    "mites"
+   ],
+   "names_hi": [
+    "खाज",
+    "खुजली",
+    "रात में खुजली",
+    "पूरे परिवार को खुजली",
+    "उंगलियों के बीच खुजली",
+    "खारिश",
+    "खाज खुजली"
+   ],
+   "en": {
+    "what": "A tiny mite that burrows in the skin and spreads by close skin contact. Very itchy, often worse at night, and usually several people in a home itch.",
+    "looks": "Small itchy bumps and scratch marks between the fingers, on the wrists, elbows, armpits, waist, buttocks and genitals; tiny grey lines (burrows). The head is spared except in babies.",
+    "when": "See a doctor. Everyone who lives with the person must be treated at the same time, even without itching.",
+    "tips": "Wash bedding and clothes in hot water on the day of treatment. The itch can last 2 to 3 weeks after treatment."
+   },
+   "hi": {
+    "what": "एक बहुत छोटा कीड़ा (माइट) जो त्वचा में सुरंग बनाता है और नज़दीकी त्वचा संपर्क से फैलता है। बहुत खुजली, अक्सर रात में ज़्यादा, और घर में कई लोगों को खुजली होती है।",
+    "looks": "उंगलियों के बीच, कलाई, कोहनी, बगल, कमर, नितंब और गुप्तांग पर छोटे खुजली वाले दाने और खरोंच; छोटी भूरी लकीरें। सिर पर नहीं होता, सिवाय शिशुओं के।",
+    "when": "डॉक्टर को दिखाएँ। घर के सभी लोगों का इलाज एक साथ होना चाहिए, खुजली न हो तब भी।",
+    "tips": "इलाज वाले दिन बिस्तर और कपड़े गर्म पानी में धोएँ। इलाज के बाद 2 से 3 हफ़्ते तक खुजली रह सकती है।"
+   },
+   "look_alikes": [
+    "eczema_atopic",
+    "insect_bites"
+   ],
+   "source": "ch. 5, pp. 58–63",
+   "pic": "bumps"
+  },
+  {
+   "id": "head_lice",
+   "urgency": "watch",
+   "contagious": "yes",
+   "names_en": [
+    "head lice",
+    "lice",
+    "nits",
+    "itchy scalp child"
+   ],
+   "names_hi": [
+    "जूँ",
+    "जुएं",
+    "लीख",
+    "सिर में खुजली"
+   ],
+   "en": {
+    "what": "Small insects that live in the hair and spread by head-to-head contact and shared combs. Very common in school children.",
+    "looks": "Itchy scalp, tiny white eggs (nits) stuck firmly to the hairs near the scalp, and small moving lice.",
+    "when": "Ask a doctor or pharmacist about treatment. The whole family and close friends should be checked at the same time.",
+    "tips": "Comb wet hair with a fine-toothed comb. Do not share combs."
+   },
+   "hi": {
+    "what": "बालों में रहने वाले छोटे कीड़े जो सिर से सिर छूने और साझा कंघी से फैलते हैं। स्कूल के बच्चों में बहुत आम।",
+    "looks": "सिर में खुजली, बालों पर जड़ के पास मज़बूती से चिपके छोटे सफ़ेद अंडे (लीख), और चलती जूँ।",
+    "when": "इलाज के बारे में डॉक्टर या फार्मासिस्ट से पूछें। पूरे परिवार की एक साथ जाँच करें।",
+    "tips": "गीले बालों में बारीक कंघी करें। कंघी साझा न करें।"
+   },
+   "look_alikes": [
+    "seb_derm"
+   ],
+   "source": "ch. 5, pp. 63–65",
+   "pic": "hair"
+  },
+  {
+   "id": "insect_bites",
+   "urgency": "watch",
+   "contagious": "no",
+   "names_en": [
+    "insect bite",
+    "mosquito bite",
+    "flea bite",
+    "bed bugs",
+    "papular urticaria",
+    "itchy bumps legs"
+   ],
+   "names_hi": [
+    "कीड़े का काटना",
+    "मच्छर का काटना",
+    "खटमल",
+    "पिस्सू",
+    "पैरों पर खुजली वाले दाने"
+   ],
+   "en": {
+    "what": "Itchy bumps from mosquitoes, fleas from pets, bed bugs or mites. Some children react strongly and keep getting crops of bumps.",
+    "looks": "Small itchy red bumps, sometimes with a central dot or blister, often in groups or lines, on exposed skin or the legs.",
+    "when": "Call 108 at once for swelling of the face or tongue, trouble breathing or fainting after a sting. See a doctor if bites become red, hot and painful (infection).",
+    "tips": "Look for the cause: pets, bedding, mosquito nets."
+   },
+   "hi": {
+    "what": "मच्छर, पालतू जानवरों के पिस्सू, खटमल या माइट से खुजली वाले दाने। कुछ बच्चों पर इनका असर बहुत ज़्यादा होता है।",
+    "looks": "छोटे खुजली वाले लाल दाने, कभी बीच में बिंदु या छाला, अक्सर गुच्छे या लाइन में, खुली त्वचा या पैरों पर।",
+    "when": "डंक के बाद चेहरे या जीभ पर सूजन, सांस की तकलीफ़ या बेहोशी हो तो तुरंत 108 पर कॉल करें। दाने लाल, गर्म और दर्द वाले हो जाएँ तो डॉक्टर को दिखाएँ।",
+    "tips": "कारण ढूँढें: पालतू जानवर, बिस्तर, मच्छरदानी।"
+   },
+   "look_alikes": [
+    "scabies",
+    "urticaria"
+   ],
+   "source": "ch. 5, pp. 65–68",
+   "pic": "bumps"
+  },
+  {
+   "id": "urticaria",
+   "urgency": "doctor",
+   "contagious": "no",
+   "names_en": [
+    "hives",
+    "urticaria",
+    "nettle rash",
+    "welts",
+    "allergy rash",
+    "itchy raised patches that come and go",
+    "angioedema",
+    "swollen lips"
+   ],
+   "names_hi": [
+    "पित्ती",
+    "शीतपित्त",
+    "एलर्जी के चकत्ते",
+    "उभरे खुजली वाले दाग",
+    "होंठ सूजना"
+   ],
+   "en": {
+    "what": "Itchy raised patches caused by histamine released in the skin. Triggers include foods, medicines, infections, heat, cold or pressure, but often no cause is found.",
+    "looks": "Pink, raised, itchy welts that change shape and each one fades within a day. Deeper swelling of lips, eyes or face is called angioedema.",
+    "when": "Call 108 at once if the tongue or throat swells or there is trouble breathing or swallowing. See a doctor if it lasts more than a few weeks or follows a new medicine.",
+    "tips": "Note what you ate or took before it started."
+   },
+   "hi": {
+    "what": "त्वचा में हिस्टामिन निकलने से उभरे खुजली वाले चकत्ते। कारण खाना, दवा, संक्रमण, गर्मी, ठंड या दबाव हो सकते हैं, पर अक्सर कारण नहीं मिलता।",
+    "looks": "गुलाबी, उभरे, खुजली वाले चकत्ते जो आकार बदलते हैं और हर एक एक दिन में मिट जाता है। होंठ, आँख या चेहरे की गहरी सूजन को एंजियोएडिमा कहते हैं।",
+    "when": "जीभ या गला सूजे, या सांस लेने या निगलने में तकलीफ़ हो तो तुरंत 108 पर कॉल करें। कुछ हफ़्तों से ज़्यादा चले या नई दवा के बाद हो तो डॉक्टर को दिखाएँ।",
+    "tips": "शुरू होने से पहले क्या खाया या लिया, लिख लें।"
+   },
+   "look_alikes": [
+    "insect_bites",
+    "erythema_multiforme"
+   ],
+   "source": "ch. 6, pp. 71–75",
+   "pic": "welts"
+  },
+  {
+   "id": "drug_rash_severe",
+   "urgency": "emergency",
+   "contagious": "no",
+   "names_en": [
+    "stevens-johnson",
+    "sjs",
+    "toxic epidermal necrolysis",
+    "ten",
+    "skin peeling with fever",
+    "mouth sores and rash after medicine",
+    "severe drug reaction"
+   ],
+   "names_hi": [
+    "दवा से गंभीर रिएक्शन",
+    "दवा के बाद त्वचा छिलना",
+    "बुखार के साथ छाले और मुँह के घाव"
+   ],
+   "en": {
+    "what": "A rare but dangerous reaction, usually to a medicine started in the last few weeks, in which the skin and the inside of the mouth and eyes blister and peel.",
+    "looks": "Fever and feeling very unwell, painful red or dark skin, blisters, skin peeling off, and sore eyes, mouth or genitals.",
+    "when": "This is an emergency: call 108 or 112 and go to a hospital now. Take the list of medicines you have taken.",
+    "tips": ""
+   },
+   "hi": {
+    "what": "एक कम होने वाला पर ख़तरनाक रिएक्शन, अक्सर पिछले कुछ हफ़्तों में शुरू की गई दवा से, जिसमें त्वचा और मुँह व आँखों के अंदर छाले होकर छिलने लगते हैं।",
+    "looks": "बुखार और बहुत कमज़ोरी, दर्द वाली लाल या गहरी त्वचा, छाले, त्वचा उतरना, और आँख, मुँह या गुप्तांग में घाव।",
+    "when": "यह इमरजेंसी है: 108 या 112 पर कॉल करें और अभी अस्पताल जाएँ। ली गई दवाओं की सूची साथ ले जाएँ।",
+    "tips": ""
+   },
+   "look_alikes": [
+    "erythema_multiforme",
+    "chickenpox"
+   ],
+   "source": "ch. 6, pp. 75–76, 92–95",
+   "pic": "blisters"
+  },
+  {
+   "id": "erythema_multiforme",
+   "urgency": "soon",
+   "contagious": "no",
+   "names_en": [
+    "erythema multiforme",
+    "target spots",
+    "target lesions",
+    "bullseye rash"
+   ],
+   "names_hi": [
+    "निशाने जैसे दाग",
+    "गोल लाल छल्ले वाले दाग"
+   ],
+   "en": {
+    "what": "A short-lived reaction of the skin, often after a cold sore or another infection, sometimes after a medicine.",
+    "looks": "Red spots, some shaped like a target with rings, mostly on hands, arms and face; sometimes sore mouth or blisters.",
+    "when": "See a doctor within a day or two. If the mouth, eyes or genitals are badly affected, or skin peels, it is an emergency (108).",
+    "tips": ""
+   },
+   "hi": {
+    "what": "त्वचा का कम समय चलने वाला रिएक्शन, अक्सर होंठ के छाले या किसी और संक्रमण के बाद, कभी-कभी दवा के बाद।",
+    "looks": "लाल दाग, कुछ निशाने जैसे छल्लों वाले, ज़्यादातर हाथों, बाँहों और चेहरे पर; कभी मुँह में घाव या छाले।",
+    "when": "एक-दो दिन में डॉक्टर को दिखाएँ। मुँह, आँख या गुप्तांग ज़्यादा प्रभावित हों या त्वचा उतरे तो इमरजेंसी है (108)।",
+    "tips": ""
+   },
+   "look_alikes": [
+    "urticaria",
+    "drug_rash_severe"
+   ],
+   "source": "ch. 6, pp. 75–76",
+   "pic": "target"
+  },
+  {
+   "id": "lupus",
+   "urgency": "doctor",
+   "contagious": "no",
+   "names_en": [
+    "lupus",
+    "sle",
+    "butterfly rash",
+    "discoid lupus",
+    "red rash on cheeks and nose"
+   ],
+   "names_hi": [
+    "ल्यूपस",
+    "तितली जैसे दाने",
+    "गालों और नाक पर लाली"
+   ],
+   "en": {
+    "what": "An autoimmune disease in which the body attacks its own tissues. It can affect only the skin or also joints, kidneys and other organs. More common in young women.",
+    "looks": "Redness across the cheeks and nose after sun, or red scaly patches on the face, ears or scalp that heal with scars, pale or dark marks and hair loss.",
+    "when": "See a doctor, especially with joint pain, fever, tiredness or swelling of the feet.",
+    "tips": "Protect the skin from the sun."
+   },
+   "hi": {
+    "what": "एक ऑटोइम्यून बीमारी जिसमें शरीर अपने ही अंगों पर हमला करता है। यह सिर्फ़ त्वचा पर या जोड़ों, गुर्दों और दूसरे अंगों पर भी असर कर सकती है। जवान महिलाओं में ज़्यादा।",
+    "looks": "धूप के बाद गालों और नाक पर लाली, या चेहरे, कान या सिर पर लाल पपड़ीदार दाग जो निशान, हल्के-गहरे दाग और बाल झड़ने के साथ ठीक होते हैं।",
+    "when": "डॉक्टर को दिखाएँ, ख़ासकर जोड़ों में दर्द, बुखार, थकान या पैरों में सूजन के साथ।",
+    "tips": "त्वचा को धूप से बचाएँ।"
+   },
+   "look_alikes": [
+    "rosacea",
+    "seb_derm"
+   ],
+   "source": "ch. 6, pp. 78–80",
+   "pic": "dark_patch"
+  },
+  {
+   "id": "eczema_atopic",
+   "urgency": "doctor",
+   "contagious": "no",
+   "names_en": [
+    "eczema",
+    "atopic dermatitis",
+    "atopic eczema",
+    "dry itchy skin child",
+    "itchy rash elbows knees"
+   ],
+   "names_hi": [
+    "एक्ज़िमा",
+    "छाजन",
+    "सूखी खुजली वाली त्वचा",
+    "कोहनी और घुटने के पीछे खुजली"
+   ],
+   "en": {
+    "what": "A long-lasting, very itchy skin condition that usually starts in babies and often runs in families with asthma or hay fever. Most children grow out of it. It is not contagious.",
+    "looks": "Dry, red, itchy, scratched skin, in babies on the face, later in the elbow and knee creases, wrists and neck; thickened skin where it is rubbed.",
+    "when": "See a doctor for a treatment plan, and soon if it weeps, crusts yellow, or has painful blisters (infection).",
+    "tips": "Use a plain moisturiser often, take short lukewarm baths, pat dry, and wear cotton instead of wool."
+   },
+   "hi": {
+    "what": "लंबी चलने वाली, बहुत खुजली वाली त्वचा की समस्या जो अक्सर शिशुओं में शुरू होती है और उन परिवारों में होती है जिनमें दमा या एलर्जी है। ज़्यादातर बच्चे बड़े होकर ठीक हो जाते हैं। यह छूत की नहीं है।",
+    "looks": "सूखी, लाल, खुजली वाली, खरोंची हुई त्वचा; शिशुओं में चेहरे पर, बाद में कोहनी और घुटने के मोड़, कलाई और गर्दन पर।",
+    "when": "इलाज की योजना के लिए डॉक्टर को दिखाएँ, और जल्दी दिखाएँ अगर इससे पानी रिसे, पीली पपड़ी जमे या दर्द वाले छाले हों।",
+    "tips": "सादा मॉइस्चराइज़र बार-बार लगाएँ, गुनगुने पानी से जल्दी नहाएँ, थपथपाकर सुखाएँ, ऊन की जगह सूती कपड़े पहनें।"
+   },
+   "look_alikes": [
+    "scabies",
+    "seb_derm",
+    "psoriasis"
+   ],
+   "source": "ch. 8, pp. 105–114",
+   "pic": "redness"
+  },
+  {
+   "id": "seb_derm",
+   "urgency": "watch",
+   "contagious": "no",
+   "names_en": [
+    "seborrhoeic dermatitis",
+    "seborrheic dermatitis",
+    "dandruff",
+    "flaky scalp",
+    "scaly eyebrows",
+    "cradle cap"
+   ],
+   "names_hi": [
+    "रूसी",
+    "डैंड्रफ़",
+    "सिर की पपड़ी",
+    "भौंहों में पपड़ी"
+   ],
+   "en": {
+    "what": "A common, mild, long-lasting skin rash linked to a yeast that lives on oily skin. It comes and goes.",
+    "looks": "Dandruff, and pink scaly patches on the eyebrows, sides of the nose, behind the ears, and on the central chest.",
+    "when": "See a doctor if it is widespread, very red, or comes on suddenly and severely in an adult.",
+    "tips": ""
+   },
+   "hi": {
+    "what": "एक आम, हल्का, लंबा चलने वाला दाना जो तैलीय त्वचा पर रहने वाले यीस्ट से जुड़ा है। यह आता-जाता रहता है।",
+    "looks": "रूसी, और भौंहों, नाक के किनारों, कान के पीछे और छाती के बीच गुलाबी पपड़ीदार दाग।",
+    "when": "अगर यह बहुत फैला है, बहुत लाल है, या बड़ों में अचानक और तेज़ी से हुआ है, तो डॉक्टर को दिखाएँ।",
+    "tips": ""
+   },
+   "look_alikes": [
+    "psoriasis",
+    "ringworm_groin"
+   ],
+   "source": "ch. 8, pp. 114–117",
+   "pic": "plaque"
+  },
+  {
+   "id": "eczema_contact",
+   "urgency": "doctor",
+   "contagious": "no",
+   "names_en": [
+    "contact dermatitis",
+    "allergy to metal",
+    "nickel allergy",
+    "hair dye allergy",
+    "detergent rash",
+    "housewife eczema",
+    "cement rash"
+   ],
+   "names_hi": [
+    "संपर्क एलर्जी",
+    "बालों की डाई से एलर्जी",
+    "धातु से एलर्जी",
+    "साबुन-डिटर्जेंट से हाथ ख़राब"
+   ],
+   "en": {
+    "what": "Eczema caused by something touching the skin: either irritation (soap, detergent, cement, solvents) or an allergy (nickel in buckles and jewellery, hair dye, rubber, some creams).",
+    "looks": "Red, itchy, sometimes blistered or cracked skin where the substance touched, for example the hands, under a belt buckle, or the scalp and face after hair dye.",
+    "when": "See a doctor. Swelling of the face after hair dye needs a doctor the same day. A patch test can find an allergy.",
+    "tips": "Wear gloves for wet work, and avoid the substance once found."
+   },
+   "hi": {
+    "what": "त्वचा को छूने वाली किसी चीज़ से होने वाला एक्ज़िमा: जलन से (साबुन, डिटर्जेंट, सीमेंट) या एलर्जी से (बकल और गहनों का निकल, बालों की डाई, रबर, कुछ क्रीम)।",
+    "looks": "जहाँ चीज़ छुई वहाँ लाल, खुजली वाली, कभी छाले वाली या फटी त्वचा, जैसे हाथ, बेल्ट के बकल के नीचे, या डाई के बाद सिर और चेहरा।",
+    "when": "डॉक्टर को दिखाएँ। डाई के बाद चेहरे पर सूजन हो तो उसी दिन डॉक्टर को दिखाएँ।",
+    "tips": "गीले काम के लिए दस्ताने पहनें, और पता चलने पर उस चीज़ से बचें।"
+   },
+   "look_alikes": [
+    "eczema_atopic",
+    "athletes_foot"
+   ],
+   "source": "ch. 8, pp. 121–125",
+   "pic": "redness"
+  },
+  {
+   "id": "eczema_discoid",
+   "urgency": "doctor",
+   "contagious": "no",
+   "names_en": [
+    "discoid eczema",
+    "nummular eczema",
+    "coin shaped patches"
+   ],
+   "names_hi": [
+    "सिक्के जैसे दाग वाला एक्ज़िमा",
+    "गोल खुजली वाले दाग"
+   ],
+   "en": {
+    "what": "A type of eczema, mostly in middle-aged and older people, with round itchy patches.",
+    "looks": "Coin-sized, pink-red, scaly, itchy patches on the arms and legs, with a less sharp edge than ringworm or psoriasis.",
+    "when": "See a doctor: it can look like ringworm, psoriasis or other conditions, which are treated differently.",
+    "tips": "Use moisturiser often."
+   },
+   "hi": {
+    "what": "एक्ज़िमा का एक प्रकार, ज़्यादातर अधेड़ और बुज़ुर्ग लोगों में, जिसमें गोल खुजली वाले दाग होते हैं।",
+    "looks": "बाँहों और पैरों पर सिक्के जितने, गुलाबी-लाल, पपड़ीदार, खुजली वाले दाग।",
+    "when": "डॉक्टर को दिखाएँ: यह दाद, सोरायसिस या दूसरी समस्याओं जैसा दिख सकता है, जिनका इलाज अलग है।",
+    "tips": "मॉइस्चराइज़र बार-बार लगाएँ।"
+   },
+   "look_alikes": [
+    "ringworm_body",
+    "psoriasis",
+    "bowen"
+   ],
+   "source": "ch. 8, pp. 117–118",
+   "pic": "ring"
+  },
+  {
+   "id": "lichen_simplex",
+   "urgency": "doctor",
+   "contagious": "no",
+   "names_en": [
+    "lichen simplex",
+    "neurodermatitis",
+    "thick itchy patch",
+    "itch scratch cycle"
+   ],
+   "names_hi": [
+    "मोटी खुजली वाली त्वचा",
+    "बार-बार खुजाने से मोटा दाग"
+   ],
+   "en": {
+    "what": "A patch of skin that becomes thick from constant rubbing and scratching of an itch.",
+    "looks": "One or a few thick, dark or red, rough patches with deep skin lines, often on the back of the neck, ankles, wrists or genitals.",
+    "when": "See a doctor; it can look like psoriasis or lichen planus.",
+    "tips": "Keeping the nails short and covering the patch at night can help break the itch-scratch habit."
+   },
+   "hi": {
+    "what": "लगातार खुजाने और रगड़ने से मोटी हो चुकी त्वचा का एक दाग।",
+    "looks": "एक या कुछ मोटे, गहरे या लाल, खुरदुरे दाग जिन पर गहरी लकीरें होती हैं, अक्सर गर्दन के पीछे, टखनों, कलाई या गुप्तांग पर।",
+    "when": "डॉक्टर को दिखाएँ; यह सोरायसिस या लाइकेन प्लेनस जैसा दिख सकता है।",
+    "tips": "नाखून छोटे रखें और रात में दाग को ढककर रखें।"
+   },
+   "look_alikes": [
+    "psoriasis",
+    "lichen_planus"
+   ],
+   "source": "ch. 8, pp. 119–121",
+   "pic": "plaque"
+  },
+  {
+   "id": "psoriasis",
+   "urgency": "doctor",
+   "contagious": "no",
+   "names_en": [
+    "psoriasis",
+    "silvery scales",
+    "thick red scaly patches",
+    "scaly elbows knees",
+    "nail pitting"
+   ],
+   "names_hi": [
+    "सोरायसिस",
+    "छाल रोग",
+    "चाँदी जैसी पपड़ी",
+    "मोटे लाल पपड़ीदार दाग"
+   ],
+   "en": {
+    "what": "A long-lasting condition, often running in families, in which the skin grows too fast. It is not contagious. It comes and goes over the years.",
+    "looks": "Thick, red, raised patches with a sharp edge and silvery scales, often on elbows, knees, scalp and lower back; small pits in the nails.",
+    "when": "See a doctor for treatment, and soon if the whole skin becomes red, there are many pus spots with fever, or the joints are painful and swollen.",
+    "tips": "Strong steroid creams used without a doctor can make it flare badly when stopped."
+   },
+   "hi": {
+    "what": "लंबी चलने वाली समस्या, अक्सर परिवार में, जिसमें त्वचा बहुत तेज़ी से बनती है। यह छूत की नहीं है। यह सालों तक आती-जाती रहती है।",
+    "looks": "मोटे, लाल, उभरे दाग जिनका किनारा साफ़ और पपड़ी चाँदी जैसी होती है, अक्सर कोहनी, घुटनों, सिर और कमर पर; नाखूनों में छोटे गड्ढे।",
+    "when": "इलाज के लिए डॉक्टर को दिखाएँ, और जल्दी दिखाएँ अगर पूरी त्वचा लाल हो जाए, बुखार के साथ बहुत से मवाद वाले दाने हों, या जोड़ों में दर्द और सूजन हो।",
+    "tips": "डॉक्टर के बिना तेज़ स्टेरॉयड क्रीम लगाने से बंद करने पर यह बहुत भड़क सकता है।"
+   },
+   "look_alikes": [
+    "eczema_discoid",
+    "ringworm_body",
+    "seb_derm"
+   ],
+   "source": "ch. 9, pp. 128–142",
+   "pic": "plaque"
+  },
+  {
+   "id": "lichen_planus",
+   "urgency": "doctor",
+   "contagious": "no",
+   "names_en": [
+    "lichen planus",
+    "purple itchy bumps",
+    "white lace in mouth",
+    "violet flat bumps"
+   ],
+   "names_hi": [
+    "लाइकेन प्लेनस",
+    "बैंगनी खुजली वाले दाने",
+    "मुँह में सफ़ेद जाली"
+   ],
+   "en": {
+    "what": "An inflammatory condition, probably autoimmune, that usually goes away by itself within about a year. Not contagious.",
+    "looks": "Itchy, flat-topped, shiny, purple-brown small bumps, often on the wrists and shins, with fine white lines; a white lace pattern inside the cheeks; dark marks remain after healing.",
+    "when": "See a doctor to confirm it, and if mouth sores are painful or nails or scalp are affected.",
+    "tips": ""
+   },
+   "hi": {
+    "what": "सूजन वाली एक समस्या, शायद ऑटोइम्यून, जो अक्सर लगभग एक साल में अपने आप चली जाती है। छूत की नहीं है।",
+    "looks": "खुजली वाले, चपटे, चमकीले, बैंगनी-भूरे छोटे दाने, अक्सर कलाई और पिंडली पर; गालों के अंदर सफ़ेद जाली जैसा पैटर्न; ठीक होने के बाद गहरे दाग रहते हैं।",
+    "when": "पक्का करने के लिए डॉक्टर को दिखाएँ, और अगर मुँह के घाव दर्द वाले हैं या नाखून या सिर प्रभावित हैं।",
+    "tips": ""
+   },
+   "look_alikes": [
+    "lichen_simplex",
+    "psoriasis"
+   ],
+   "source": "ch. 9, pp. 144–147; ch. 20, p. 301",
+   "pic": "bumps"
+  },
+  {
+   "id": "acne",
+   "urgency": "watch",
+   "contagious": "no",
+   "names_en": [
+    "acne",
+    "pimples",
+    "blackheads",
+    "whiteheads",
+    "zits",
+    "acne scars",
+    "cystic acne"
+   ],
+   "names_hi": [
+    "मुँहासे",
+    "कील-मुँहासे",
+    "दाने",
+    "पिंपल",
+    "ब्लैकहेड",
+    "मुहांसे",
+    "फुंसियाँ"
+   ],
+   "en": {
+    "what": "Blocked, inflamed oil glands, very common in teenagers and young adults. It is not caused by dirt or food and is not contagious.",
+    "looks": "Oily skin, blackheads, red spots, pus spots and sometimes deep painful lumps on the face, chest and back.",
+    "when": "See a doctor if it leaves scars, has deep painful lumps, upsets you, or starts suddenly with irregular periods or extra hair in women.",
+    "tips": "Do not squeeze spots; it causes scars. Heavy oily creams and hair oils can make it worse."
+   },
+   "hi": {
+    "what": "तेल ग्रंथियों का बंद होकर सूज जाना, किशोरों और जवानों में बहुत आम। यह गंदगी या खाने से नहीं होता और छूत का नहीं है।",
+    "looks": "तैलीय त्वचा, ब्लैकहेड, लाल दाने, मवाद वाले दाने और कभी चेहरे, छाती और पीठ पर गहरी दर्द वाली गांठें।",
+    "when": "अगर इससे निशान पड़ते हैं, गहरी दर्द वाली गांठें हैं, यह आपको परेशान करता है, या महिलाओं में अनियमित माहवारी या ज़्यादा बालों के साथ अचानक शुरू हुआ है, तो डॉक्टर को दिखाएँ।",
+    "tips": "दाने न दबाएँ; इससे निशान पड़ते हैं। भारी तैलीय क्रीम और बालों का तेल इसे बढ़ा सकते हैं।"
+   },
+   "look_alikes": [
+    "rosacea",
+    "boils"
+   ],
+   "source": "ch. 10, pp. 149–161",
+   "pic": "bumps"
+  },
+  {
+   "id": "rosacea",
+   "urgency": "doctor",
+   "contagious": "no",
+   "names_en": [
+    "rosacea",
+    "red face",
+    "flushing",
+    "red cheeks with spots"
+   ],
+   "names_hi": [
+    "रोसेशिया",
+    "चेहरे पर लाली",
+    "लाल गाल और दाने"
+   ],
+   "en": {
+    "what": "A long-lasting redness of the face in adults, made worse by sun, heat and strong steroid creams on the face.",
+    "looks": "Constant redness and small visible blood vessels on the cheeks, nose, chin and forehead, with crops of red bumps but no blackheads; sometimes gritty, sore eyes.",
+    "when": "See a doctor, and soon if the eyes are painful or vision changes.",
+    "tips": "Use sun protection. Do not put steroid creams on the face without a doctor."
+   },
+   "hi": {
+    "what": "बड़ों में चेहरे की लंबी चलने वाली लाली, जो धूप, गर्मी और चेहरे पर तेज़ स्टेरॉयड क्रीम से बढ़ती है।",
+    "looks": "गालों, नाक, ठोड़ी और माथे पर लगातार लाली और दिखती छोटी नसें, लाल दानों के साथ पर ब्लैकहेड नहीं; कभी आँखों में किरकिरी।",
+    "when": "डॉक्टर को दिखाएँ, और आँखों में दर्द या नज़र में बदलाव हो तो जल्दी दिखाएँ।",
+    "tips": "धूप से बचाव करें। डॉक्टर के बिना चेहरे पर स्टेरॉयड क्रीम न लगाएँ।"
+   },
+   "look_alikes": [
+    "acne",
+    "lupus",
+    "seb_derm"
+   ],
+   "source": "ch. 10, pp. 162–168",
+   "pic": "redness"
+  },
+  {
+   "id": "leg_ulcer_venous",
+   "urgency": "doctor",
+   "contagious": "no",
+   "names_en": [
+    "leg ulcer",
+    "venous ulcer",
+    "wound on ankle not healing",
+    "varicose veins",
+    "dark skin lower legs"
+   ],
+   "names_hi": [
+    "पैर का घाव जो भरता नहीं",
+    "टखने पर घाव",
+    "फूली नसें",
+    "निचले पैरों पर काली त्वचा"
+   ],
+   "en": {
+    "what": "A wound on the lower leg that does not heal because blood does not flow back up the leg properly (weak vein valves). Common in older people.",
+    "looks": "Swollen ankles, brown discoloured and hard skin, swollen veins, then a shallow wet wound near the inner ankle.",
+    "when": "See a doctor. Go soon if the wound becomes very painful, smells, the leg becomes red and hot, or you have diabetes.",
+    "tips": "Raise the legs above the heart for some time each day and keep walking. Many creams used on ulcers can cause allergic rashes."
+   },
+   "hi": {
+    "what": "निचले पैर का घाव जो इसलिए नहीं भरता क्योंकि ख़ून पैर से ठीक से ऊपर नहीं लौटता (नसों के कमज़ोर वाल्व)। बुज़ुर्गों में आम।",
+    "looks": "सूजे टखने, भूरी और सख़्त त्वचा, फूली नसें, फिर टखने के अंदर की तरफ़ उथला गीला घाव।",
+    "when": "डॉक्टर को दिखाएँ। घाव में बहुत दर्द हो, बदबू आए, पैर लाल और गर्म हो, या आपको डायबिटीज़ हो तो जल्दी दिखाएँ।",
+    "tips": "रोज़ कुछ समय पैरों को दिल से ऊपर उठाकर रखें और चलते रहें।"
+   },
+   "look_alikes": [
+    "diabetic_foot",
+    "cellulitis"
+   ],
+   "source": "ch. 11, pp. 173–177",
+   "pic": "wound"
+  },
+  {
+   "id": "diabetic_foot",
+   "urgency": "soon",
+   "contagious": "no",
+   "names_en": [
+    "diabetic foot",
+    "foot ulcer",
+    "wound on sole",
+    "numb feet wound",
+    "neuropathic ulcer",
+    "pressure sore",
+    "bed sore"
+   ],
+   "names_hi": [
+    "डायबिटीज़ का पैर",
+    "तलवे का घाव",
+    "सुन्न पैर में घाव",
+    "बिस्तर के घाव",
+    "बेड सोर"
+   ],
+   "en": {
+    "what": "A wound on a foot that has lost feeling (diabetes, leprosy) or on skin pressed for a long time in a person who cannot move (bed sore). Small injuries go unnoticed and get deep.",
+    "looks": "A deep hole-like wound on the sole or heel, often with thick skin around it; or a sore over the hip, back or heels in a bedridden person.",
+    "when": "See a doctor within a day or two. Go the same day if there is redness spreading, a bad smell, black skin or fever.",
+    "tips": "Check numb feet every day with a mirror, never walk barefoot, and turn a bedridden person every few hours."
+   },
+   "hi": {
+    "what": "ऐसे पैर का घाव जिसमें एहसास नहीं रहा (डायबिटीज़, कुष्ठ), या लंबे समय तक दबी त्वचा का घाव जो व्यक्ति हिल नहीं सकता (बेड सोर)। छोटी चोट का पता नहीं चलता और वह गहरी हो जाती है।",
+    "looks": "तलवे या एड़ी पर गहरा गड्ढे जैसा घाव, अक्सर आसपास मोटी त्वचा; या बिस्तर पर पड़े व्यक्ति के कूल्हे, पीठ या एड़ियों पर घाव।",
+    "when": "एक-दो दिन में डॉक्टर को दिखाएँ। लाली फैले, बदबू आए, त्वचा काली हो या बुखार हो तो उसी दिन जाएँ।",
+    "tips": "सुन्न पैरों को रोज़ शीशे से देखें, कभी नंगे पैर न चलें, और बिस्तर पर पड़े व्यक्ति की करवट हर कुछ घंटे में बदलें।"
+   },
+   "look_alikes": [
+    "leg_ulcer_venous"
+   ],
+   "source": "ch. 11, pp. 178–179; ch. 19, p. 287",
+   "pic": "wound"
+  },
+  {
+   "id": "seb_keratosis",
+   "urgency": "watch",
+   "contagious": "no",
+   "names_en": [
+    "seborrhoeic keratosis",
+    "seborrheic wart",
+    "age spot",
+    "stuck on wart",
+    "brown warty spot elderly"
+   ],
+   "names_hi": [
+    "उम्र के भूरे मस्से",
+    "चिपके हुए भूरे दाने"
+   ],
+   "en": {
+    "what": "Very common, harmless growths of ageing skin. Many people over 40 have some.",
+    "looks": "Light brown to black, warty, slightly greasy spots that look stuck on, often on the chest, back and face.",
+    "when": "Have a dark spot checked if it is new, changing, bleeding or looks different from your others: some skin cancers look similar.",
+    "tips": ""
+   },
+   "hi": {
+    "what": "बढ़ती उम्र की त्वचा पर बहुत आम, नुकसान न करने वाली गांठें। 40 से ऊपर बहुत लोगों में कुछ होती हैं।",
+    "looks": "हल्के भूरे से काले, मस्से जैसे, थोड़े चिकने दाने जो चिपके हुए लगते हैं, अक्सर छाती, पीठ और चेहरे पर।",
+    "when": "कोई काला दाना नया हो, बदल रहा हो, उससे ख़ून आए या बाक़ी से अलग दिखे तो जाँच कराएँ: कुछ त्वचा कैंसर ऐसे ही दिखते हैं।",
+    "tips": ""
+   },
+   "look_alikes": [
+    "melanoma",
+    "warts"
+   ],
+   "source": "ch. 12, pp. 184–185",
+   "pic": "spot"
+  },
+  {
+   "id": "mole",
+   "urgency": "watch",
+   "contagious": "no",
+   "names_en": [
+    "mole",
+    "moles",
+    "naevus",
+    "nevus",
+    "til",
+    "birthmark brown"
+   ],
+   "names_hi": [
+    "तिल",
+    "मस्सा काला",
+    "जन्म का निशान",
+    "तिल बढ़ना",
+    "तिल का रंग बदलना"
+   ],
+   "en": {
+    "what": "A cluster of pigment cells. Most people have several and nearly all stay harmless.",
+    "looks": "A round or oval, evenly brown spot or bump with a smooth edge that stays the same.",
+    "when": "See a doctor soon if a mole is new after age 30, grows, changes shape or colour, has an uneven edge or several colours, itches, bleeds or crusts. The skin check in this app can help you decide; it is not a diagnosis.",
+    "tips": "Take a photo every few months to see change (My spots in the app)."
+   },
+   "hi": {
+    "what": "रंग बनाने वाली कोशिकाओं का एक गुच्छा। ज़्यादातर लोगों में कुछ होते हैं और लगभग सभी नुकसान नहीं करते।",
+    "looks": "गोल या अंडाकार, एक जैसा भूरा दाग या उभार जिसका किनारा चिकना होता है और जो बदलता नहीं।",
+    "when": "अगर 30 की उम्र के बाद नया तिल आए, बढ़े, आकार या रंग बदले, किनारा टेढ़ा हो या कई रंग हों, खुजली, ख़ून या पपड़ी हो, तो जल्दी डॉक्टर को दिखाएँ। ऐप की स्किन जाँच फ़ैसले में मदद करती है; यह डायग्नोसिस नहीं है।",
+    "tips": "हर कुछ महीनों में फ़ोटो लें ताकि बदलाव दिखे (ऐप में मेरे दाग)।"
+   },
+   "look_alikes": [
+    "melanoma",
+    "seb_keratosis"
+   ],
+   "source": "ch. 12, pp. 188–194",
+   "pic": "spot"
+  },
+  {
+   "id": "melanoma",
+   "urgency": "soon",
+   "contagious": "no",
+   "names_en": [
+    "melanoma",
+    "skin cancer mole",
+    "changing mole",
+    "black spot growing",
+    "black spot under nail",
+    "dark spot on sole"
+   ],
+   "names_hi": [
+    "मेलानोमा",
+    "बदलता तिल",
+    "बढ़ता काला दाग",
+    "नाखून के नीचे काली लकीर",
+    "तलवे पर काला दाग",
+    "तिल से ख़ून",
+    "तिल बदल रहा"
+   ],
+   "en": {
+    "what": "A cancer of the pigment cells. Found early, it can usually be cured with a small operation; found late, it can spread. In Indian skin it is often on the soles, palms or under the nails.",
+    "looks": "A new or changing dark spot: uneven shape, uneven edge, several colours, larger than a pencil eraser, growing, itching, bleeding or crusting; or a new dark line in a nail.",
+    "when": "See a doctor within 2 weeks for any spot like this. Only a doctor, often with a biopsy, can tell.",
+    "tips": "Do not wait to see if it changes more."
+   },
+   "hi": {
+    "what": "रंग बनाने वाली कोशिकाओं का कैंसर। जल्दी पता चले तो अक्सर छोटे ऑपरेशन से ठीक हो जाता है; देर से पता चले तो फैल सकता है। भारतीय त्वचा में यह अक्सर तलवों, हथेलियों या नाखूनों के नीचे होता है।",
+    "looks": "नया या बदलता काला दाग: टेढ़ा आकार, असमान किनारा, कई रंग, पेंसिल के रबर से बड़ा, बढ़ता, खुजली, ख़ून या पपड़ी वाला; या नाखून में नई काली लकीर।",
+    "when": "ऐसे किसी भी दाग के लिए 2 हफ़्ते के अंदर डॉक्टर को दिखाएँ। सिर्फ़ डॉक्टर, अक्सर बायोप्सी से, बता सकते हैं।",
+    "tips": "और बदलने का इंतज़ार न करें।"
+   },
+   "look_alikes": [
+    "mole",
+    "seb_keratosis"
+   ],
+   "source": "ch. 13, pp. 219–223",
+   "pic": "spot"
+  },
+  {
+   "id": "bcc",
+   "urgency": "soon",
+   "contagious": "no",
+   "names_en": [
+    "basal cell carcinoma",
+    "bcc",
+    "rodent ulcer",
+    "pearly bump that bleeds",
+    "sore on face not healing"
+   ],
+   "names_hi": [
+    "बेसल सेल कैंसर",
+    "चेहरे पर न भरने वाला घाव",
+    "मोती जैसा उभार जिससे ख़ून आए"
+   ],
+   "en": {
+    "what": "The most common skin cancer. It grows slowly and almost never spreads, but it destroys the skin around it if left.",
+    "looks": "A shiny, pearly bump with small blood vessels, or a sore with a raised rolled edge that bleeds, crusts and does not heal, usually on the face.",
+    "when": "See a doctor within a few weeks for any sore on the face that has not healed in a month.",
+    "tips": ""
+   },
+   "hi": {
+    "what": "सबसे आम त्वचा कैंसर। यह धीरे बढ़ता है और लगभग कभी नहीं फैलता, पर छोड़ दिया जाए तो आसपास की त्वचा को नष्ट करता है।",
+    "looks": "चमकीला, मोती जैसा उभार जिस पर छोटी नसें दिखती हैं, या उभरे किनारे वाला घाव जिससे ख़ून आता है, पपड़ी जमती है और भरता नहीं, अक्सर चेहरे पर।",
+    "when": "चेहरे का कोई घाव एक महीने में न भरे तो कुछ हफ़्तों में डॉक्टर को दिखाएँ।",
+    "tips": ""
+   },
+   "look_alikes": [
+    "mole",
+    "scc"
+   ],
+   "source": "ch. 13, pp. 214–217",
+   "pic": "lump"
+  },
+  {
+   "id": "scc",
+   "urgency": "soon",
+   "contagious": "no",
+   "names_en": [
+    "squamous cell carcinoma",
+    "scc",
+    "growing warty lump",
+    "ulcer in old scar",
+    "skin cancer sore"
+   ],
+   "names_hi": [
+    "स्क्वैमस सेल कैंसर",
+    "बढ़ती मस्से जैसी गांठ",
+    "पुराने निशान में घाव"
+   ],
+   "en": {
+    "what": "A skin cancer that can spread if left. It grows on sun-damaged skin, old burn scars, long-standing ulcers and in people on medicines that lower immunity.",
+    "looks": "A growing, hard, warty or crusted lump, or a sore that bleeds and does not heal.",
+    "when": "See a doctor within 2 weeks for any growing lump or non-healing sore, especially in an old scar or ulcer.",
+    "tips": ""
+   },
+   "hi": {
+    "what": "एक त्वचा कैंसर जो छोड़ दिया जाए तो फैल सकता है। यह धूप से ख़राब त्वचा, पुराने जलने के निशान, पुराने घाव और इम्युनिटी कम करने वाली दवाओं वाले लोगों में होता है।",
+    "looks": "बढ़ती, सख़्त, मस्से जैसी या पपड़ी वाली गांठ, या घाव जिससे ख़ून आता है और भरता नहीं।",
+    "when": "कोई बढ़ती गांठ या न भरने वाला घाव, ख़ासकर पुराने निशान या घाव में, हो तो 2 हफ़्ते के अंदर डॉक्टर को दिखाएँ।",
+    "tips": ""
+   },
+   "look_alikes": [
+    "warts",
+    "actinic_keratosis"
+   ],
+   "source": "ch. 13, pp. 211–214",
+   "pic": "lump"
+  },
+  {
+   "id": "actinic_keratosis",
+   "urgency": "doctor",
+   "contagious": "no",
+   "names_en": [
+    "actinic keratosis",
+    "solar keratosis",
+    "rough scaly spot sun",
+    "sun damage spot"
+   ],
+   "names_hi": [
+    "धूप से खुरदुरा दाग",
+    "धूप से हुआ पपड़ीदार दाग"
+   ],
+   "en": {
+    "what": "Rough spots on skin damaged by years of sun, mostly in fair-skinned older people. A few can turn into skin cancer.",
+    "looks": "Small, rough, pink or grey scaly spots on the face, ears, scalp and backs of the hands, easier to feel than to see.",
+    "when": "See a doctor, and soon if one becomes thick, tender, grows or bleeds.",
+    "tips": "Protect the skin from midday sun with a hat and clothing."
+   },
+   "hi": {
+    "what": "सालों की धूप से ख़राब त्वचा पर खुरदुरे दाग, ज़्यादातर गोरी त्वचा वाले बुज़ुर्गों में। इनमें से कुछ कैंसर बन सकते हैं।",
+    "looks": "चेहरे, कान, सिर और हाथों के ऊपर छोटे, खुरदुरे, गुलाबी या भूरे पपड़ीदार दाग, जो देखने से ज़्यादा छूने पर महसूस होते हैं।",
+    "when": "डॉक्टर को दिखाएँ, और अगर कोई मोटा हो, दबाने पर दुखे, बढ़े या उससे ख़ून आए तो जल्दी दिखाएँ।",
+    "tips": "दोपहर की धूप से टोपी और कपड़ों से बचें।"
+   },
+   "look_alikes": [
+    "scc",
+    "bowen"
+   ],
+   "source": "ch. 13, pp. 207–210",
+   "pic": "plaque"
+  },
+  {
+   "id": "bowen",
+   "urgency": "doctor",
+   "contagious": "no",
+   "names_en": [
+    "bowen's disease",
+    "red scaly patch lower leg elderly"
+   ],
+   "names_hi": [
+    "बोवेन रोग",
+    "बुज़ुर्ग के पैर पर लाल पपड़ीदार दाग"
+   ],
+   "en": {
+    "what": "An early skin cancer that stays in the top layer of the skin. It grows slowly and can later become invasive.",
+    "looks": "A single, flat or slightly raised, red, scaly patch with a sharp edge, often on the lower leg of an older woman, that slowly grows.",
+    "when": "See a doctor; it can look like eczema, psoriasis or ringworm, and a biopsy decides.",
+    "tips": ""
+   },
+   "hi": {
+    "what": "शुरुआती त्वचा कैंसर जो त्वचा की ऊपरी परत में रहता है। यह धीरे बढ़ता है और बाद में अंदर फैल सकता है।",
+    "looks": "एक अकेला, चपटा या थोड़ा उभरा, लाल, पपड़ीदार दाग जिसका किनारा साफ़ होता है, अक्सर बुज़ुर्ग महिला के निचले पैर पर, जो धीरे बढ़ता है।",
+    "when": "डॉक्टर को दिखाएँ; यह एक्ज़िमा, सोरायसिस या दाद जैसा दिख सकता है।",
+    "tips": ""
+   },
+   "look_alikes": [
+    "eczema_discoid",
+    "psoriasis",
+    "ringworm_body"
+   ],
+   "source": "ch. 13, pp. 210–211",
+   "pic": "plaque"
+  },
+  {
+   "id": "keloid",
+   "urgency": "watch",
+   "contagious": "no",
+   "names_en": [
+    "keloid",
+    "raised scar",
+    "thick scar",
+    "hypertrophic scar",
+    "scar growing"
+   ],
+   "names_hi": [
+    "केलॉइड",
+    "उभरा हुआ निशान",
+    "मोटा निशान",
+    "बढ़ता निशान"
+   ],
+   "en": {
+    "what": "A scar that grows larger than the original wound. More common in darker skin, in young people, and on the chest, shoulders and ears.",
+    "looks": "A firm, raised, shiny, sometimes itchy scar that spreads beyond the cut, piercing or pimple that caused it.",
+    "when": "See a doctor if it is growing, itchy or painful. Simply cutting it out often makes it come back bigger.",
+    "tips": "If you get keloids, think twice before piercings and tell any surgeon."
+   },
+   "hi": {
+    "what": "ऐसा निशान जो असली घाव से बड़ा हो जाता है। गहरी त्वचा, जवान लोगों में, और छाती, कंधों और कानों पर ज़्यादा।",
+    "looks": "सख़्त, उभरा, चमकीला, कभी खुजली वाला निशान जो कट, छेद या दाने से आगे फैल जाता है।",
+    "when": "बढ़ रहा हो, खुजली या दर्द हो तो डॉक्टर को दिखाएँ। सिर्फ़ काटकर निकालने से यह अक्सर और बड़ा लौटता है।",
+    "tips": "अगर आपको केलॉइड होते हैं तो छेद कराने से पहले सोचें और सर्जन को बताएँ।"
+   },
+   "look_alikes": [],
+   "source": "ch. 12, pp. 197–198",
+   "pic": "lump"
+  },
+  {
+   "id": "epidermoid_cyst",
+   "urgency": "watch",
+   "contagious": "no",
+   "names_en": [
+    "cyst",
+    "sebaceous cyst",
+    "epidermoid cyst",
+    "lump under skin",
+    "lipoma",
+    "soft lump"
+   ],
+   "names_hi": [
+    "गांठ",
+    "त्वचा के नीचे गांठ",
+    "चर्बी की गांठ",
+    "सिस्ट"
+   ],
+   "en": {
+    "what": "A smooth lump under the skin filled with keratin (a cyst) or soft fat (a lipoma). Both are usually harmless.",
+    "looks": "A round, smooth, movable lump; a cyst often has a tiny dark opening on top and can become red and painful if it leaks.",
+    "when": "See a doctor if a lump grows quickly, is hard and fixed, is painful and red, or you are unsure what it is.",
+    "tips": "Do not squeeze a cyst."
+   },
+   "hi": {
+    "what": "त्वचा के नीचे चिकनी गांठ जिसमें केराटिन (सिस्ट) या नरम चर्बी (लाइपोमा) भरी होती है। दोनों अक्सर नुकसान नहीं करते।",
+    "looks": "गोल, चिकनी, हिलने वाली गांठ; सिस्ट के ऊपर अक्सर छोटा काला छेद होता है और रिसने पर लाल और दर्द वाली हो सकती है।",
+    "when": "गांठ तेज़ी से बढ़े, सख़्त और चिपकी हो, दर्द और लाली हो, या आपको पक्का न हो तो डॉक्टर को दिखाएँ।",
+    "tips": "सिस्ट को दबाएँ नहीं।"
+   },
+   "look_alikes": [
+    "boils"
+   ],
+   "source": "ch. 12, pp. 200–204",
+   "pic": "lump"
+  },
+  {
+   "id": "vitiligo",
+   "urgency": "doctor",
+   "contagious": "no",
+   "names_en": [
+    "vitiligo",
+    "leucoderma",
+    "white patches",
+    "loss of skin colour",
+    "white spots"
+   ],
+   "names_hi": [
+    "सफ़ेद दाग",
+    "विटिलिगो",
+    "ल्यूकोडर्मा",
+    "फुलबहरी",
+    "त्वचा का रंग उड़ना",
+    "सफ़ेद दाग़",
+    "सफ़ेद धब्बे"
+   ],
+   "en": {
+    "what": "The immune system destroys the skin's pigment cells in patches. It is not contagious, not leprosy, and not caused by food. It often runs in families.",
+    "looks": "Milk-white patches with sharp edges, often on the face, hands, around the mouth and eyes, and on the genitals. Feeling in the patch is normal.",
+    "when": "See a doctor to confirm it: some treatments help when started early. A pale patch that has lost feeling is different and needs a doctor soon.",
+    "tips": "White patches burn easily in the sun; cover or protect them."
+   },
+   "hi": {
+    "what": "इम्यून सिस्टम कुछ जगहों पर त्वचा की रंग बनाने वाली कोशिकाओं को नष्ट कर देता है। यह छूत का नहीं है, कुष्ठ नहीं है, और खाने से नहीं होता। अक्सर परिवार में होता है।",
+    "looks": "दूध जैसे सफ़ेद दाग जिनका किनारा साफ़ होता है, अक्सर चेहरे, हाथों, मुँह और आँखों के आसपास और गुप्तांग पर। दाग में एहसास सामान्य रहता है।",
+    "when": "पक्का करने के लिए डॉक्टर को दिखाएँ: जल्दी शुरू करने पर कुछ इलाज मदद करते हैं। जिस हल्के दाग में एहसास न हो, वह अलग है और जल्दी डॉक्टर को दिखाएँ।",
+    "tips": "सफ़ेद दाग धूप में जल्दी जलते हैं; उन्हें ढकें।"
+   },
+   "look_alikes": [
+    "leprosy",
+    "tinea_versicolor"
+   ],
+   "source": "ch. 20, pp. 297–299",
+   "pic": "light"
+  },
+  {
+   "id": "melasma",
+   "urgency": "watch",
+   "contagious": "no",
+   "names_en": [
+    "melasma",
+    "chloasma",
+    "brown patches face",
+    "mask of pregnancy",
+    "pigmentation face",
+    "dark patches cheeks"
+   ],
+   "names_hi": [
+    "झाइयाँ",
+    "झाई",
+    "चेहरे पर भूरे दाग",
+    "मेलाज़्मा",
+    "पिगमेंटेशन",
+    "चेहरे पर झाइयाँ"
+   ],
+   "en": {
+    "what": "Brown patches on the face, common in women, in pregnancy and with hormone pills, made worse by sun.",
+    "looks": "Even, light-to-dark brown patches on both cheeks, the forehead, upper lip or nose.",
+    "when": "See a doctor for treatment options. Skin-lightening creams bought without a doctor, especially those with steroids, can damage the skin.",
+    "tips": "Daily sun protection is the most important step."
+   },
+   "hi": {
+    "what": "चेहरे पर भूरे दाग, महिलाओं में, गर्भावस्था में और हार्मोन की गोलियों के साथ आम, धूप से बढ़ते हैं।",
+    "looks": "दोनों गालों, माथे, ऊपरी होंठ या नाक पर एक जैसे हल्के से गहरे भूरे दाग।",
+    "when": "इलाज के विकल्पों के लिए डॉक्टर को दिखाएँ। डॉक्टर के बिना ली गई गोरेपन की क्रीम, ख़ासकर स्टेरॉयड वाली, त्वचा को नुकसान पहुँचा सकती है।",
+    "tips": "रोज़ धूप से बचाव सबसे ज़रूरी कदम है।"
+   },
+   "look_alikes": [
+    "lupus"
+   ],
+   "source": "ch. 15, p. 238; ch. 20, p. 301",
+   "pic": "dark_patch"
+  },
+  {
+   "id": "alopecia_areata",
+   "urgency": "doctor",
+   "contagious": "no",
+   "names_en": [
+    "alopecia areata",
+    "bald patch",
+    "round patch of hair loss",
+    "hair falling in patches"
+   ],
+   "names_hi": [
+    "गंज का गोल दाग",
+    "बालों का गुच्छों में झड़ना",
+    "बालखोरा"
+   ],
+   "en": {
+    "what": "The immune system attacks hair roots, causing round bald patches. The skin itself looks healthy. Hair often grows back, especially in young people with small patches.",
+    "looks": "Smooth, round bald patches on the scalp or beard, with normal skin and no scaling.",
+    "when": "See a doctor. Scaly patches with broken hairs in a child are more likely ringworm and need treatment.",
+    "tips": ""
+   },
+   "hi": {
+    "what": "इम्यून सिस्टम बालों की जड़ों पर हमला करता है, जिससे गोल गंजे दाग बनते हैं। त्वचा ख़ुद स्वस्थ दिखती है। बाल अक्सर वापस आते हैं, ख़ासकर छोटे दाग वाले जवान लोगों में।",
+    "looks": "सिर या दाढ़ी पर चिकने, गोल गंजे दाग, सामान्य त्वचा और बिना पपड़ी के।",
+    "when": "डॉक्टर को दिखाएँ। बच्चे में टूटे बालों वाले पपड़ीदार दाग ज़्यादातर सिर का दाद होते हैं और इलाज चाहिए।",
+    "tips": ""
+   },
+   "look_alikes": [
+    "scalp_ringworm"
+   ],
+   "source": "ch. 18, pp. 271–273",
+   "pic": "hair"
+  },
+  {
+   "id": "hair_loss_pattern",
+   "urgency": "watch",
+   "contagious": "no",
+   "names_en": [
+    "hair loss",
+    "baldness",
+    "thinning hair",
+    "male pattern baldness",
+    "hair fall",
+    "hair falling after illness"
+   ],
+   "names_hi": [
+    "बाल झड़ना",
+    "गंजापन",
+    "बाल पतले होना",
+    "बाल झड़",
+    "बाल गिरना",
+    "बाल गिर",
+    "गंजा"
+   ],
+   "en": {
+    "what": "Gradual thinning is mostly inherited. Heavy shedding all over 2 to 3 months after a fever, childbirth or major illness usually recovers by itself.",
+    "looks": "Receding temples and thinning on top (men), general thinning (women), or lots of hairs coming out when combing.",
+    "when": "See a doctor if hair loss is sudden, in patches, with scaling or scarring, or with tiredness, weight change or irregular periods (thyroid, iron and hormone problems can be checked).",
+    "tips": ""
+   },
+   "hi": {
+    "what": "धीरे-धीरे बाल पतले होना ज़्यादातर ख़ानदानी होता है। बुखार, प्रसव या बड़ी बीमारी के 2 से 3 महीने बाद पूरे सिर से बहुत बाल झड़ना अक्सर अपने आप ठीक हो जाता है।",
+    "looks": "कनपटियों से पीछे हटते बाल और ऊपर पतलापन (पुरुष), पूरे सिर में पतलापन (महिलाएँ), या कंघी करते समय बहुत बाल निकलना।",
+    "when": "बाल अचानक, गुच्छों में, पपड़ी या निशान के साथ झड़ें, या थकान, वज़न में बदलाव या अनियमित माहवारी के साथ हों तो डॉक्टर को दिखाएँ।",
+    "tips": ""
+   },
+   "look_alikes": [
+    "alopecia_areata"
+   ],
+   "source": "ch. 18, pp. 268–275",
+   "pic": "hair"
+  },
+  {
+   "id": "paronychia",
+   "urgency": "doctor",
+   "contagious": "no",
+   "names_en": [
+    "paronychia",
+    "swollen nail fold",
+    "infection around nail",
+    "whitlow"
+   ],
+   "names_hi": [
+    "नाखून के पास सूजन",
+    "नाखून के किनारे पस",
+    "नाखून के आसपास संक्रमण"
+   ],
+   "en": {
+    "what": "Inflammation of the skin around a nail. The long-lasting kind is common in people whose hands are often wet (cooks, cleaners, washing).",
+    "looks": "Red, swollen, tender skin at the side or base of a nail, sometimes with pus; the nail may become ridged and discoloured.",
+    "when": "See a doctor, the same day if it is very painful, throbbing or spreading.",
+    "tips": "Keeping the hands dry is the most important part; wear cotton-lined gloves for wet work."
+   },
+   "hi": {
+    "what": "नाखून के आसपास की त्वचा की सूजन। लंबा चलने वाला रूप उन लोगों में आम है जिनके हाथ अक्सर गीले रहते हैं।",
+    "looks": "नाखून के किनारे या जड़ पर लाल, सूजी, दबाने पर दुखती त्वचा, कभी मवाद के साथ; नाखून पर लकीरें और रंग बदल सकता है।",
+    "when": "डॉक्टर को दिखाएँ; बहुत दर्द, धड़कन जैसा दर्द या फैलाव हो तो उसी दिन।",
+    "tips": "हाथ सूखे रखना सबसे ज़रूरी है; गीले काम के लिए अंदर सूती अस्तर वाले दस्ताने पहनें।"
+   },
+   "look_alikes": [
+    "nail_fungus"
+   ],
+   "source": "ch. 18, p. 277",
+   "pic": "nail"
+  },
+  {
+   "id": "sunburn_light_rash",
+   "urgency": "watch",
+   "contagious": "no",
+   "names_en": [
+    "sunburn",
+    "sun allergy",
+    "polymorphic light eruption",
+    "rash after sun",
+    "photosensitivity"
+   ],
+   "names_hi": [
+    "धूप से जलना",
+    "धूप से एलर्जी",
+    "धूप के बाद दाने"
+   ],
+   "en": {
+    "what": "Skin damaged or irritated by the sun's ultraviolet light. Some medicines and plants make the skin more sensitive to sun.",
+    "looks": "Red, sore skin (sunburn), or itchy small bumps on sun-exposed skin like the forearms, neck and face, starting hours after sun.",
+    "when": "See a doctor for blisters over a large area with fever, or a rash every time you go in the sun, especially after starting a new medicine.",
+    "tips": "Avoid midday sun, use shade, a hat and long sleeves."
+   },
+   "hi": {
+    "what": "धूप की पराबैंगनी रोशनी से ख़राब या चिढ़ी त्वचा। कुछ दवाएँ और पौधे त्वचा को धूप के प्रति ज़्यादा संवेदनशील बनाते हैं।",
+    "looks": "लाल, दुखती त्वचा (धूप से जलना), या धूप लगने वाली जगह जैसे बाँह, गर्दन और चेहरे पर धूप के कुछ घंटे बाद खुजली वाले छोटे दाने।",
+    "when": "बड़े हिस्से पर छाले और बुखार हो, या हर बार धूप में दाने हों, ख़ासकर नई दवा शुरू करने के बाद, तो डॉक्टर को दिखाएँ।",
+    "tips": "दोपहर की धूप से बचें, छाँव, टोपी और पूरी बाँह के कपड़े इस्तेमाल करें।"
+   },
+   "look_alikes": [
+    "lupus",
+    "eczema_contact"
+   ],
+   "source": "ch. 3, pp. 27–33",
+   "pic": "redness"
+  },
+  {
+   "id": "prickly_heat",
+   "urgency": "watch",
+   "contagious": "no",
+   "names_en": [
+    "prickly heat",
+    "heat rash",
+    "miliaria",
+    "sweat rash"
+   ],
+   "names_hi": [
+    "घमौरियाँ",
+    "घमौरी",
+    "पसीने के दाने",
+    "गर्मी के दाने"
+   ],
+   "en": {
+    "what": "Blocked sweat ducts in hot, humid weather, very common in babies and in summer.",
+    "looks": "Tiny clear blisters or small red itchy, prickly bumps on the neck, back, chest and skin folds.",
+    "when": "See a doctor if the bumps fill with pus, there is fever, or it does not settle in a cooler place.",
+    "tips": "Cool the person with a fan, loose cotton clothes and cool baths. Do not wrap babies too warmly."
+   },
+   "hi": {
+    "what": "गर्म, नम मौसम में पसीने की नलियाँ बंद होना, शिशुओं में और गर्मियों में बहुत आम।",
+    "looks": "गर्दन, पीठ, छाती और सिलवटों पर बहुत छोटे साफ़ छाले या छोटे लाल चुभने वाले खुजली वाले दाने।",
+    "when": "दानों में मवाद भर जाए, बुखार हो, या ठंडी जगह पर भी ठीक न हो तो डॉक्टर को दिखाएँ।",
+    "tips": "पंखा, ढीले सूती कपड़े और ठंडे पानी से नहलाकर ठंडक दें। शिशुओं को बहुत गर्म न लपेटें।"
+   },
+   "look_alikes": [
+    "candida_folds",
+    "scabies"
+   ],
+   "source": "ch. 3, pp. 33–34",
+   "pic": "bumps"
+  },
+  {
+   "id": "nappy_rash",
+   "urgency": "watch",
+   "contagious": "no",
+   "names_en": [
+    "nappy rash",
+    "diaper rash",
+    "napkin rash",
+    "baby bottom rash"
+   ],
+   "names_hi": [
+    "डायपर रैश",
+    "शिशु के कूल्हों पर लाली",
+    "नैपी के दाने"
+   ],
+   "en": {
+    "what": "Irritation of a baby's skin from urine and stool held against it by a nappy.",
+    "looks": "Red, shiny, sore skin on the buttocks and genitals where the nappy touches, usually sparing the skin folds.",
+    "when": "See a doctor if it is not better in a few days, spreads into the folds with small spots at the edge (yeast), has blisters or pus, or the baby has fever.",
+    "tips": "Change nappies often, leave the nappy off for some time each day, use soft cotton, and a plain barrier ointment."
+   },
+   "hi": {
+    "what": "नैपी में पेशाब और मल के त्वचा से लगे रहने से शिशु की त्वचा में जलन।",
+    "looks": "नितंबों और गुप्तांग पर जहाँ नैपी छूती है वहाँ लाल, चमकीली, दुखती त्वचा, आमतौर पर सिलवटें बची रहती हैं।",
+    "when": "कुछ दिनों में ठीक न हो, सिलवटों में किनारे पर छोटे दानों के साथ फैले, छाले या मवाद हों, या शिशु को बुखार हो तो डॉक्टर को दिखाएँ।",
+    "tips": "नैपी बार-बार बदलें, रोज़ कुछ समय बिना नैपी के रखें, नरम सूती कपड़ा इस्तेमाल करें।"
+   },
+   "look_alikes": [
+    "candida_folds",
+    "seb_derm"
+   ],
+   "source": "ch. 14, pp. 228–230",
+   "pic": "redness"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+# Production-like stack: PostgreSQL + API + web. Copy .env.example to .env first and fill it in.
+#   docker compose up -d --build        then open http://localhost:3000 (put an HTTPS proxy such as Caddy in front)
+#   docker compose exec api python -m app.cli create-admin 98XXXXXXXX "Your Name"
+#   docker compose exec api python -m app.cli purge          (daily, e.g. from cron)
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: medimirror
+      POSTGRES_USER: medimirror
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U medimirror"]
+      interval: 5s
+      retries: 10
+
+  api:
+    build: { context: ., dockerfile: services/api/Dockerfile }
+    restart: unless-stopped
+    depends_on: { db: { condition: service_healthy } }
+    environment:
+      APP_ENV: production
+      DATABASE_URL: postgresql+psycopg://medimirror:${POSTGRES_PASSWORD}@db:5432/medimirror
+      SITE_URL: ${SITE_URL:?set SITE_URL in .env}
+      ALLOWED_ORIGINS: ${SITE_URL}
+      COOKIE_SECURE: "1"
+      TRUSTED_PROXIES: 127.0.0.1,::1,172.16.0.0/12
+      JWT_SECRET: ${JWT_SECRET:?run python -m app.cli gen-secrets}
+      FILE_ENCRYPTION_KEY: ${FILE_ENCRYPTION_KEY:?run python -m app.cli gen-secrets}
+      GRIEVANCE_OFFICER_NAME: ${GRIEVANCE_OFFICER_NAME:?required by IT Rules 2021}
+      GRIEVANCE_OFFICER_EMAIL: ${GRIEVANCE_OFFICER_EMAIL:?required by IT Rules 2021}
+      OTP_CHANNEL: ${OTP_CHANNEL:-email}
+      SMTP_HOST: ${SMTP_HOST:-}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+      SMTP_FROM: ${SMTP_FROM:-}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      SUPPORT_EMAIL: ${SUPPORT_EMAIL:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      VIDEO_BASE_URL: ${VIDEO_BASE_URL:-https://meet.jit.si}
+    volumes: [uploads:/data]
+    expose: ["8000"]
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+      args: { NEXT_PUBLIC_SITE_URL: "${SITE_URL}", API_URL: "http://api:8000" }
+    restart: unless-stopped
+    depends_on: [api]
+    environment:
+      API_URL: http://api:8000
+    ports: ["3000:3000"]
+
+volumes:
+  pgdata:
+  uploads:

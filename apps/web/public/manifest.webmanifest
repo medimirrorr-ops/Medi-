@@ -1,0 +1,28 @@
+{
+  "id": "/?app=medimirror",
+  "name": "MediMirror – care close to home",
+  "short_name": "MediMirror",
+  "description": "Book verified doctors, get prescriptions and medicines delivered, and check skin spots with your phone. In 15 Indian languages. Not a diagnosis.",
+  "lang": "en-IN",
+  "dir": "auto",
+  "start_url": "/login?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#F4F1EA",
+  "theme_color": "#0F4D43",
+  "categories": ["medical", "health"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Skin check", "url": "/app/scan?source=pwa", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Appointments", "url": "/patient/appointments?source=pwa", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Prescriptions", "url": "/patient/prescriptions?source=pwa", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

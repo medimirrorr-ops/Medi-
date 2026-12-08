@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-paper text-ink antialiased; font-feature-settings: 'ss01', 'cv11'; }
+  ::selection { @apply bg-brand/20; }
+  :focus-visible { outline: 2px solid theme('colors.brand.DEFAULT'); outline-offset: 2px; }
+  input[type='number']::-webkit-inner-spin-button { opacity: .4; }
+
+  /* Indic scripts have tall stacked vowel signs and Nastaliq (Urdu) is taller still: never clip them. */
+  :lang(hi), :lang(raj), :lang(bho), :lang(mr), :lang(bn), :lang(as), :lang(pa), :lang(gu),
+  :lang(ta), :lang(te), :lang(kn), :lang(ml), :lang(or) { --script-leading: 1.35; }
+  :lang(ur) { --script-leading: 1.6; }
+  :is(:lang(hi), :lang(raj), :lang(bho), :lang(mr), :lang(bn), :lang(as), :lang(pa), :lang(gu),
+      :lang(ta), :lang(te), :lang(kn), :lang(ml), :lang(or), :lang(ur)) :is(h1, h2, h3, .font-display) {
+    line-height: var(--script-leading) !important;
+    letter-spacing: 0 !important;
+  }
+  :lang(ur) { line-height: 2.1; }
+  /* Uppercase + wide tracking is a Latin-only style. */
+  .uppercase:not(:lang(en)) { text-transform: none; letter-spacing: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+@media print {
+  @page { size: A4; margin: 14mm; }
+  body { background: white !important; }
+}
+
+/* Text size (A- / A / A+), set on <html data-text> by the TextSize control. zoom scales px sizes too. */
+html[data-text='sm'] body { zoom: 0.9; }
+html[data-text='lg'] body { zoom: 1.12; }
+html[data-text='xl'] body { zoom: 1.25; }
+
+/* Skip link: visible only when focused with the keyboard. */
+.skip-link { position: absolute; inset-inline-start: 1rem; top: -100px; z-index: 100; }
+.skip-link:focus { top: 0.75rem; }
+
+/* The block the narrator is reading aloud (components/Narrator.tsx). */
+.mm-reading {
+  background-color: rgb(233 185 73 / 0.28);
+  box-shadow: 0 0 0 4px rgb(233 185 73 / 0.28);
+  border-radius: 6px;
+  transition: background-color 0.2s, box-shadow 0.2s;
+}
+@media print {
+  .mm-reading { background: none; box-shadow: none; }
+}

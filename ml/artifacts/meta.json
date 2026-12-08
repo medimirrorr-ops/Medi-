@@ -1,0 +1,868 @@
+{
+  "name": "medimirror-efficientnet-b0",
+  "version": "2026.12.08-cpu3",
+  "created": "2026-12-07T18:31:45",
+  "smoke_test_only": false,
+  "classes": [
+    {
+      "id": "mel",
+      "label": "Melanoma",
+      "group": "urgent"
+    },
+    {
+      "id": "nv",
+      "label": "Melanocytic Nevi",
+      "group": "low_concern"
+    },
+    {
+      "id": "bcc",
+      "label": "Basal Cell Ca.",
+      "group": "urgent"
+    },
+    {
+      "id": "akiec",
+      "label": "Actinic Keratosis",
+      "group": "monitor"
+    },
+    {
+      "id": "bkl",
+      "label": "Benign Keratosis",
+      "group": "low_concern"
+    },
+    {
+      "id": "df",
+      "label": "Dermatofibroma",
+      "group": "low_concern"
+    },
+    {
+      "id": "vasc",
+      "label": "Vascular Lesion",
+      "group": "monitor"
+    }
+  ],
+  "input": {
+    "name": "input",
+    "shape": [
+      1,
+      3,
+      224,
+      224
+    ],
+    "layout": "NCHW",
+    "color": "RGB",
+    "resize": "centre square crop, then bilinear resize",
+    "scale": 0.00392156862745098,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "outputs": {
+    "logits": [
+      1,
+      7
+    ],
+    "cam": "[1, classes, h, w]; relu(cam[top]) then normalise = Grad-CAM"
+  },
+  "calibration": {
+    "method": "temperature scaling on validation",
+    "temperature": 0.906534763925232,
+    "ece_val_before": 0.03277959379519259,
+    "ece_val_after": 0.026170283413778438
+  },
+  "policy": {
+    "theta_urgent": 0.07166533172130585,
+    "theta_conf": 0.8558425903320312,
+    "urgent_classes": [
+      "mel",
+      "bcc"
+    ],
+    "monitor_classes": [
+      "akiec",
+      "vasc"
+    ],
+    "low_concern_classes": [
+      "nv",
+      "bkl",
+      "df"
+    ],
+    "sens_target_val": 0.92,
+    "abstain_frac_val": 0.1,
+    "theta_mel": 0.021702280268073082,
+    "theta_mel_note": "P(melanoma) >= theta_mel -> see a doctor soon. Fitted on validation (target <= 3% melanoma told low concern), checked once on test. Added 2026-12-08 (plan v7, phase 4A)."
+  },
+  "gradcam": {
+    "randomisation_mean_abs_spearman": 0.1548709261448126,
+    "closed_form_vs_autograd_max_diff": 8.940696716308594e-08,
+    "passed": true,
+    "rule": "mean |spearman| < 0.5 against a randomised model, and CAM == Grad-CAM"
+  },
+  "split": {
+    "method": "stratified by dx, grouped by lesion_id",
+    "fractions": [
+      0.71,
+      0.145,
+      0.145
+    ],
+    "seed": 42,
+    "manifest_sha256": "a16df3335d089ef87b30cc9b0953627503f113371e080093ad9f2d56de23d331",
+    "counts": {
+      "train": {
+        "images": 7105,
+        "lesions": 5306,
+        "per_class": {
+          "mel": 786,
+          "nv": 4755,
+          "bcc": 369,
+          "akiec": 235,
+          "bkl": 779,
+          "df": 76,
+          "vasc": 105
+        }
+      },
+      "val": {
+        "images": 1467,
+        "lesions": 1082,
+        "per_class": {
+          "mel": 166,
+          "nv": 992,
+          "bcc": 69,
+          "akiec": 45,
+          "bkl": 158,
+          "df": 17,
+          "vasc": 20
+        }
+      },
+      "test": {
+        "images": 1443,
+        "lesions": 1082,
+        "per_class": {
+          "mel": 161,
+          "nv": 958,
+          "bcc": 76,
+          "akiec": 47,
+          "bkl": 162,
+          "df": 22,
+          "vasc": 17
+        }
+      }
+    }
+  },
+  "metrics": {
+    "val": {
+      "per_class": {
+        "mel": {
+          "sensitivity": 0.572289156626506,
+          "specificity": 0.9385088393543428,
+          "auroc": 0.8924552938888529
+        },
+        "nv": {
+          "sensitivity": 0.9092741935483871,
+          "specificity": 0.8042105263157895,
+          "auroc": 0.9365365025466892
+        },
+        "bcc": {
+          "sensitivity": 0.8405797101449275,
+          "specificity": 0.9828326180257511,
+          "auroc": 0.9811117331177044
+        },
+        "akiec": {
+          "sensitivity": 0.5777777777777777,
+          "specificity": 0.9873417721518988,
+          "auroc": 0.9272386310360994
+        },
+        "bkl": {
+          "sensitivity": 0.5886075949367089,
+          "specificity": 0.9694423223834988,
+          "auroc": 0.9330970593070369
+        },
+        "df": {
+          "sensitivity": 0.7058823529411765,
+          "specificity": 0.9993103448275862,
+          "auroc": 0.9444624746450304
+        },
+        "vasc": {
+          "sensitivity": 1.0,
+          "specificity": 0.9965445749827229,
+          "auroc": 0.9992743607463719
+        }
+      },
+      "balanced_accuracy": 0.7420586837107833,
+      "accuracy": 0.8220858895705522,
+      "accuracy_answered": 0.8289855072463768,
+      "ece": 0.026170283413778438,
+      "urgent_caught": 0.9234042553191489,
+      "melanoma_told_low_concern": 0.08433734939759036,
+      "abstain_rate": 0.05930470347648262,
+      "policy_table": {
+        "mel": {
+          "n": 166,
+          "see_a_doctor_soon": 0.8975903614457831,
+          "monitor": 0.006024096385542169,
+          "low_concern": 0.08433734939759036,
+          "cant_tell": 0.012048192771084338
+        },
+        "nv": {
+          "n": 992,
+          "see_a_doctor_soon": 0.2782258064516129,
+          "monitor": 0.0020161290322580645,
+          "low_concern": 0.6713709677419355,
+          "cant_tell": 0.04838709677419355
+        },
+        "bcc": {
+          "n": 69,
+          "see_a_doctor_soon": 0.9855072463768116,
+          "monitor": 0.014492753623188406,
+          "low_concern": 0.0,
+          "cant_tell": 0.0
+        },
+        "akiec": {
+          "n": 45,
+          "see_a_doctor_soon": 0.5555555555555556,
+          "monitor": 0.26666666666666666,
+          "low_concern": 0.08888888888888889,
+          "cant_tell": 0.08888888888888889
+        },
+        "bkl": {
+          "n": 158,
+          "see_a_doctor_soon": 0.4430379746835443,
+          "monitor": 0.0189873417721519,
+          "low_concern": 0.34177215189873417,
+          "cant_tell": 0.1962025316455696
+        },
+        "df": {
+          "n": 17,
+          "see_a_doctor_soon": 0.7058823529411765,
+          "monitor": 0.0,
+          "low_concern": 0.29411764705882354,
+          "cant_tell": 0.0
+        },
+        "vasc": {
+          "n": 20,
+          "see_a_doctor_soon": 0.25,
+          "monitor": 0.65,
+          "low_concern": 0.0,
+          "cant_tell": 0.1
+        }
+      },
+      "confusion_matrix": [
+        [
+          95,
+          50,
+          4,
+          6,
+          9,
+          1,
+          1
+        ],
+        [
+          51,
+          902,
+          11,
+          3,
+          21,
+          0,
+          4
+        ],
+        [
+          2,
+          5,
+          58,
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          5,
+          26,
+          7,
+          0,
+          0
+        ],
+        [
+          17,
+          37,
+          3,
+          8,
+          93,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          20
+        ]
+      ]
+    },
+    "test": {
+      "per_class": {
+        "mel": {
+          "sensitivity": 0.5590062111801242,
+          "specificity": 0.9570982839313572,
+          "auroc": 0.9068032286508851
+        },
+        "nv": {
+          "sensitivity": 0.9258872651356994,
+          "specificity": 0.8309278350515464,
+          "auroc": 0.9553429610657942
+        },
+        "bcc": {
+          "sensitivity": 0.881578947368421,
+          "specificity": 0.9773226042428675,
+          "auroc": 0.9891810726523698
+        },
+        "akiec": {
+          "sensitivity": 0.6595744680851063,
+          "specificity": 0.9885386819484241,
+          "auroc": 0.965600804730842
+        },
+        "bkl": {
+          "sensitivity": 0.6666666666666666,
+          "specificity": 0.9679937548790007,
+          "auroc": 0.9408930137527588
+        },
+        "df": {
+          "sensitivity": 0.5454545454545454,
+          "specificity": 0.9978888106966924,
+          "auroc": 0.9862772695285011
+        },
+        "vasc": {
+          "sensitivity": 1.0,
+          "specificity": 0.9978962131837307,
+          "auroc": 0.9999174985562247
+        }
+      },
+      "balanced_accuracy": 0.7483097291272234,
+      "accuracy": 0.83991683991684,
+      "accuracy_answered": 0.8481291269258987,
+      "ece": 0.03040291004435355,
+      "urgent_caught": 0.9662447257383966,
+      "melanoma_told_low_concern": 0.037267080745341616,
+      "abstain_rate": 0.03257103257103257,
+      "confusion_matrix": [
+        [
+          90,
+          48,
+          2,
+          2,
+          16,
+          0,
+          3
+        ],
+        [
+          39,
+          887,
+          12,
+          4,
+          15,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          67,
+          4,
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          4,
+          31,
+          7,
+          1,
+          0
+        ],
+        [
+          8,
+          29,
+          10,
+          6,
+          108,
+          1,
+          0
+        ],
+        [
+          4,
+          3,
+          3,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          17
+        ]
+      ],
+      "ece_uncalibrated": 0.04177417419721742,
+      "note": "outcome rates use the policy with theta_mel (plan v7, 4A); the old ones are under test_without_theta_mel. Class metrics are unchanged."
+    },
+    "test_ci95": {
+      "mel_sensitivity": [
+        0.4636145104895105,
+        0.6496815286624203
+      ],
+      "mel_specificity": [
+        0.9450240935535054,
+        0.9708494248055516
+      ],
+      "mel_auroc": [
+        0.8731744202532133,
+        0.9352498036730535
+      ],
+      "nv_sensitivity": [
+        0.906910817378434,
+        0.944974136062535
+      ],
+      "nv_specificity": [
+        0.7870177769729029,
+        0.8744446474783193
+      ],
+      "nv_auroc": [
+        0.9407375973978293,
+        0.9684480565075145
+      ],
+      "bcc_sensitivity": [
+        0.8072333916083916,
+        0.9425961538461538
+      ],
+      "bcc_specificity": [
+        0.9662930340261151,
+        0.9862385269350729
+      ],
+      "bcc_auroc": [
+        0.9828045082326151,
+        0.9939522215796586
+      ],
+      "akiec_sensitivity": [
+        0.5151515151515151,
+        0.7942722371967654
+      ],
+      "akiec_specificity": [
+        0.9822978859586515,
+        0.993248112938912
+      ],
+      "akiec_auroc": [
+        0.94458931650384,
+        0.9839116061952459
+      ],
+      "bkl_sensitivity": [
+        0.5797613636363637,
+        0.7508152173913043
+      ],
+      "bkl_specificity": [
+        0.9556240986625972,
+        0.9792162014888154
+      ],
+      "bkl_auroc": [
+        0.9086057554084217,
+        0.964944443442763
+      ],
+      "df_sensitivity": [
+        0.17901069518716578,
+        0.8049999999999998
+      ],
+      "df_specificity": [
+        0.9951438624741449,
+        1.0
+      ],
+      "df_auroc": [
+        0.9602326426991458,
+        0.9988197931227444
+      ],
+      "vasc_sensitivity": [
+        1.0,
+        1.0
+      ],
+      "vasc_specificity": [
+        0.9944644498047324,
+        1.0
+      ],
+      "vasc_auroc": [
+        0.9995779913338811,
+        1.0
+      ],
+      "balanced_accuracy": [
+        0.6915255159486731,
+        0.7951576555941192
+      ],
+      "urgent_caught": [
+        0.8529084747964664,
+        0.9508580942622951
+      ],
+      "melanoma_told_low_concern": [
+        0.03569606042049398,
+        0.1388891574418717
+      ]
+    },
+    "test_with_theta_mel": {
+      "melanoma_told_low_concern": 0.037267080745341616,
+      "urgent_caught": 0.9662447257383966,
+      "moles_sent_to_doctor": 0.33194154488517746,
+      "all_sent_to_doctor": 0.4760914760914761,
+      "cant_tell": 0.03257103257103257
+    },
+    "val_with_theta_mel": {
+      "melanoma_told_low_concern": 0.024096385542168676,
+      "urgent_caught": 0.9659574468085106,
+      "moles_sent_to_doctor": 0.39818548387096775,
+      "all_sent_to_doctor": 0.520109066121336,
+      "cant_tell": 0.03612815269256987
+    },
+    "test_without_theta_mel": {
+      "urgent_caught": 0.9071729957805907,
+      "melanoma_told_low_concern": 0.08074534161490683,
+      "abstain_rate": 0.05544005544005544,
+      "policy_table": {
+        "mel": {
+          "n": 161,
+          "see_a_doctor_soon": 0.8633540372670807,
+          "monitor": 0.006211180124223602,
+          "low_concern": 0.08074534161490683,
+          "cant_tell": 0.049689440993788817
+        },
+        "nv": {
+          "n": 958,
+          "see_a_doctor_soon": 0.22025052192066805,
+          "monitor": 0.0,
+          "low_concern": 0.7369519832985386,
+          "cant_tell": 0.04279749478079332
+        },
+        "bcc": {
+          "n": 76,
+          "see_a_doctor_soon": 1.0,
+          "monitor": 0.0,
+          "low_concern": 0.0,
+          "cant_tell": 0.0
+        },
+        "akiec": {
+          "n": 47,
+          "see_a_doctor_soon": 0.48936170212765956,
+          "monitor": 0.3829787234042553,
+          "low_concern": 0.0425531914893617,
+          "cant_tell": 0.0851063829787234
+        },
+        "bkl": {
+          "n": 162,
+          "see_a_doctor_soon": 0.4444444444444444,
+          "monitor": 0.0,
+          "low_concern": 0.41358024691358025,
+          "cant_tell": 0.1419753086419753
+        },
+        "df": {
+          "n": 22,
+          "see_a_doctor_soon": 0.6818181818181818,
+          "monitor": 0.0,
+          "low_concern": 0.22727272727272727,
+          "cant_tell": 0.09090909090909091
+        },
+        "vasc": {
+          "n": 17,
+          "see_a_doctor_soon": 0.11764705882352941,
+          "monitor": 0.7647058823529411,
+          "low_concern": 0.0,
+          "cant_tell": 0.11764705882352941
+        }
+      }
+    }
+  },
+  "release_gates": {
+    "evaluation_integrity": {
+      "target": "lesion-disjoint, test once, manifest hashed",
+      "value": "a16df3335d08",
+      "pass": true
+    },
+    "urgent_caught_val": {
+      "target": ">= 90%",
+      "value": "92.3%",
+      "pass": true
+    },
+    "urgent_caught_test": {
+      "target": ">= 90%",
+      "value": "96.6%",
+      "pass": true
+    },
+    "melanoma_low_concern_test": {
+      "target": "<= 5%",
+      "value": "3.7%",
+      "pass": true
+    },
+    "calibration_ece_test": {
+      "target": "<= 0.05",
+      "value": "0.030",
+      "pass": true
+    },
+    "onnx_parity": {
+      "target": "<= 1e-3",
+      "value": "7.2e-06",
+      "pass": true
+    },
+    "gradcam_sanity": {
+      "target": "passes randomisation test",
+      "value": "0.15",
+      "pass": true
+    },
+    "melanoma_low_concern_phone_photos": {
+      "target": "<= 5% (PAD-UFES-20)",
+      "value": "11.5%",
+      "pass": false
+    }
+  },
+  "onnx": {
+    "file": "medimirror.onnx",
+    "sha256": "f2326ac35038f0e9023cb9c5da6781a712b02f65692c013cf0f6c210f73a6eda",
+    "opset": 17,
+    "parity_max_abs_diff": 7.152557373046875e-06
+  },
+  "training": {
+    "smoke": false,
+    "seed": 42,
+    "arch": "efficientnet_b0",
+    "img_size": 224,
+    "batch_size": 32,
+    "workers": 4,
+    "head_epochs": 0,
+    "epochs": 6,
+    "patience": 3,
+    "lr_head": 0.001,
+    "lr": 3e-05,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.1,
+    "sampler_power": 0.3,
+    "epoch_samples": 0,
+    "threads": 12,
+    "init": "runs/cpu2/best.pt",
+    "select": "mix",
+    "split": [
+      0.71,
+      0.145,
+      0.145
+    ],
+    "sens_target": 0.92,
+    "abstain_frac": 0.1,
+    "bootstrap": 500,
+    "n_golden": 10,
+    "version": "2026.12.08-cpu3"
+  },
+  "intended_use": "Pre-screening guidance and tracking of pigmented skin spots. Says which of 7 patterns a photo most resembles and what to do next. Not a diagnosis.",
+  "limitations": [
+    "Trained on dermatoscope images, mostly from light-skinned patients, not phone photos.",
+    "Seven pigmented-lesion classes only; anything else gets a forced, meaningless answer.",
+    "A wrong 'low concern' is the most dangerous error; the app never says a spot is safe.",
+    "Cannot replace an examination by a doctor."
+  ],
+  "external": {
+    "ISIC 2018 Task 3 test": {
+      "evaluated_at": "2026-12-08T06:14:35+00:00",
+      "with_quality_gate": {
+        "n": 1511,
+        "quality_pass_rate": 0.9953673064195897,
+        "urgent_told_see_doctor": 0.9621212121212122,
+        "must_flag_told_low_concern": 0.029315960912052116,
+        "melanoma_told_low_concern": 0.04093567251461988,
+        "abstain_rate": 0.05294506949040371,
+        "n_melanoma": 171,
+        "ci95": {
+          "quality_pass_rate": [
+            0.991506858693139,
+            0.9986666666666667
+          ],
+          "urgent_told_see_doctor": [
+            0.9323843416370107,
+            0.9856463617499271
+          ],
+          "must_flag_told_low_concern": [
+            0.00955262839635572,
+            0.05397009315624422
+          ],
+          "melanoma_told_low_concern": [
+            0.01057652767497327,
+            0.08001612903225805
+          ],
+          "abstain_rate": [
+            0.04149789144439949,
+            0.06514657170632036
+          ]
+        }
+      },
+      "model_only": {
+        "n": 1511,
+        "quality_pass_rate": 0.9953673064195897,
+        "urgent_told_see_doctor": 0.9621212121212122,
+        "must_flag_told_low_concern": 0.029315960912052116,
+        "melanoma_told_low_concern": 0.04093567251461988,
+        "abstain_rate": 0.048312375909993384,
+        "n_melanoma": 171,
+        "ci95": {
+          "quality_pass_rate": [
+            0.991506858693139,
+            0.9986666666666667
+          ],
+          "urgent_told_see_doctor": [
+            0.9323843416370107,
+            0.9856463617499271
+          ],
+          "must_flag_told_low_concern": [
+            0.00955262839635572,
+            0.05397009315624422
+          ],
+          "melanoma_told_low_concern": [
+            0.01057652767497327,
+            0.08001612903225805
+          ],
+          "abstain_rate": [
+            0.037351333431686715,
+            0.06008046740691392
+          ]
+        }
+      },
+      "by_fitzpatrick": {
+        "unknown": {
+          "n": 1511,
+          "quality_pass_rate": 0.9953673064195897,
+          "urgent_told_see_doctor": 0.9621212121212122,
+          "must_flag_told_low_concern": 0.029315960912052116,
+          "melanoma_told_low_concern": 0.04093567251461988,
+          "abstain_rate": 0.048312375909993384,
+          "n_melanoma": 171
+        }
+      }
+    },
+    "PAD-UFES-20 (phone photos)": {
+      "evaluated_at": "2026-12-08T06:15:29+00:00",
+      "with_quality_gate": {
+        "n": 2298,
+        "quality_pass_rate": 0.963881636205396,
+        "urgent_told_see_doctor": 0.9253065774804905,
+        "must_flag_told_low_concern": 0.03188565145684442,
+        "melanoma_told_low_concern": 0.11538461538461539,
+        "abstain_rate": 0.10400348128807659,
+        "n_melanoma": 52,
+        "ci95": {
+          "quality_pass_rate": [
+            0.9551446958933767,
+            0.9720709186840472
+          ],
+          "urgent_told_see_doctor": [
+            0.908145833999169,
+            0.9434219882065931
+          ],
+          "must_flag_told_low_concern": [
+            0.023588512027817754,
+            0.04141972275576599
+          ],
+          "melanoma_told_low_concern": [
+            0.037020202020202016,
+            0.21055161943319833
+          ],
+          "abstain_rate": [
+            0.09126356662869155,
+            0.1191711618993541
+          ]
+        }
+      },
+      "model_only": {
+        "n": 2298,
+        "quality_pass_rate": 0.963881636205396,
+        "urgent_told_see_doctor": 0.9442586399108138,
+        "must_flag_told_low_concern": 0.032985156679494226,
+        "melanoma_told_low_concern": 0.15384615384615385,
+        "abstain_rate": 0.07049608355091384,
+        "n_melanoma": 52,
+        "ci95": {
+          "quality_pass_rate": [
+            0.9551446958933767,
+            0.9720709186840472
+          ],
+          "urgent_told_see_doctor": [
+            0.9285714285714286,
+            0.9596189280449762
+          ],
+          "must_flag_told_low_concern": [
+            0.02438958363595547,
+            0.04262649341942281
+          ],
+          "melanoma_told_low_concern": [
+            0.0571031746031746,
+            0.2692307692307692
+          ],
+          "abstain_rate": [
+            0.059636992221261884,
+            0.0819804837395348
+          ]
+        }
+      },
+      "by_fitzpatrick": {
+        "I-II": {
+          "n": 1029,
+          "quality_pass_rate": 0.9757045675413022,
+          "urgent_told_see_doctor": 0.9500780031201248,
+          "must_flag_told_low_concern": 0.017634854771784232,
+          "melanoma_told_low_concern": 0.13157894736842105,
+          "abstain_rate": 0.04664723032069971,
+          "n_melanoma": 38
+        },
+        "III-IV": {
+          "n": 454,
+          "quality_pass_rate": 0.9625550660792952,
+          "urgent_told_see_doctor": 0.9288537549407114,
+          "must_flag_told_low_concern": 0.0425,
+          "melanoma_told_low_concern": 0.21428571428571427,
+          "abstain_rate": 0.046255506607929514,
+          "n_melanoma": 14
+        },
+        "V-VI": {
+          "n": 11,
+          "quality_pass_rate": 0.9090909090909091,
+          "urgent_told_see_doctor": 1.0,
+          "must_flag_told_low_concern": 0.125,
+          "melanoma_told_low_concern": null,
+          "abstain_rate": 0.09090909090909091,
+          "n_melanoma": 0
+        },
+        "unknown": {
+          "n": 804,
+          "quality_pass_rate": 0.9502487562189055,
+          "urgent_told_see_doctor": null,
+          "must_flag_told_low_concern": 0.05592841163310962,
+          "melanoma_told_low_concern": null,
+          "abstain_rate": 0.11442786069651742,
+          "n_melanoma": 0
+        }
+      }
+    }
+  }
+}

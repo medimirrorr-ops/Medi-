@@ -1,0 +1,11 @@
+import { chromium, devices } from '@playwright/test';
+const b = await chromium.launch();
+const ctx = await b.newContext({ ...devices['Pixel 7'] });
+const p = await ctx.newPage();
+await p.goto('http://localhost:3000/', { waitUntil: 'load', timeout: 120000 });
+await p.waitForTimeout(2000);
+console.log('overflow', await p.evaluate(() => document.documentElement.scrollWidth - innerWidth));
+await p.getByTestId('hero-slider').scrollIntoViewIfNeeded();
+await p.waitForTimeout(600);
+await p.screenshot({ path: '.probe/slider-m.png' });
+await b.close();

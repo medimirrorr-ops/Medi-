@@ -1,0 +1,183 @@
+{
+  "dataset": "ISIC 2018 Task 3 test",
+  "model": "medimirror-efficientnet-b0 2026.12.08-cpu3",
+  "smoke_model": false,
+  "images_missing": 1,
+  "evaluated_at": "2026-12-08T06:14:35+00:00",
+  "with_quality_gate": {
+    "n": 1511,
+    "quality_pass_rate": 0.9953673064195897,
+    "urgent_told_see_doctor": 0.9621212121212122,
+    "must_flag_told_low_concern": 0.029315960912052116,
+    "melanoma_told_low_concern": 0.04093567251461988,
+    "abstain_rate": 0.05294506949040371,
+    "n_melanoma": 171,
+    "ci95": {
+      "quality_pass_rate": [
+        0.991506858693139,
+        0.9986666666666667
+      ],
+      "urgent_told_see_doctor": [
+        0.9323843416370107,
+        0.9856463617499271
+      ],
+      "must_flag_told_low_concern": [
+        0.00955262839635572,
+        0.05397009315624422
+      ],
+      "melanoma_told_low_concern": [
+        0.01057652767497327,
+        0.08001612903225805
+      ],
+      "abstain_rate": [
+        0.04149789144439949,
+        0.06514657170632036
+      ]
+    },
+    "outcomes": {
+      "akiec": {
+        "n": 43,
+        "see_a_doctor_soon": 0.7209302325581395,
+        "monitor": 0.16279069767441862,
+        "low_concern": 0.0,
+        "cant_tell": 0.11627906976744186
+      },
+      "bcc": {
+        "n": 93,
+        "see_a_doctor_soon": 0.967741935483871,
+        "monitor": 0.0,
+        "low_concern": 0.021505376344086023,
+        "cant_tell": 0.010752688172043012
+      },
+      "bkl": {
+        "n": 217,
+        "see_a_doctor_soon": 0.5990783410138248,
+        "monitor": 0.009216589861751152,
+        "low_concern": 0.3087557603686636,
+        "cant_tell": 0.08294930875576037
+      },
+      "df": {
+        "n": 44,
+        "see_a_doctor_soon": 0.5,
+        "monitor": 0.022727272727272728,
+        "low_concern": 0.3181818181818182,
+        "cant_tell": 0.1590909090909091
+      },
+      "mel": {
+        "n": 171,
+        "see_a_doctor_soon": 0.9590643274853801,
+        "monitor": 0.0,
+        "low_concern": 0.04093567251461988,
+        "cant_tell": 0.0
+      },
+      "nv": {
+        "n": 908,
+        "see_a_doctor_soon": 0.3755506607929515,
+        "monitor": 0.0,
+        "low_concern": 0.5770925110132159,
+        "cant_tell": 0.0473568281938326
+      },
+      "vasc": {
+        "n": 35,
+        "see_a_doctor_soon": 0.4,
+        "monitor": 0.37142857142857144,
+        "low_concern": 0.05714285714285714,
+        "cant_tell": 0.17142857142857143
+      }
+    }
+  },
+  "model_only": {
+    "n": 1511,
+    "quality_pass_rate": 0.9953673064195897,
+    "urgent_told_see_doctor": 0.9621212121212122,
+    "must_flag_told_low_concern": 0.029315960912052116,
+    "melanoma_told_low_concern": 0.04093567251461988,
+    "abstain_rate": 0.048312375909993384,
+    "n_melanoma": 171,
+    "ci95": {
+      "quality_pass_rate": [
+        0.991506858693139,
+        0.9986666666666667
+      ],
+      "urgent_told_see_doctor": [
+        0.9323843416370107,
+        0.9856463617499271
+      ],
+      "must_flag_told_low_concern": [
+        0.00955262839635572,
+        0.05397009315624422
+      ],
+      "melanoma_told_low_concern": [
+        0.01057652767497327,
+        0.08001612903225805
+      ],
+      "abstain_rate": [
+        0.037351333431686715,
+        0.06008046740691392
+      ]
+    },
+    "outcomes": {
+      "akiec": {
+        "n": 43,
+        "see_a_doctor_soon": 0.7209302325581395,
+        "monitor": 0.16279069767441862,
+        "low_concern": 0.0,
+        "cant_tell": 0.11627906976744186
+      },
+      "bcc": {
+        "n": 93,
+        "see_a_doctor_soon": 0.967741935483871,
+        "monitor": 0.0,
+        "low_concern": 0.021505376344086023,
+        "cant_tell": 0.010752688172043012
+      },
+      "bkl": {
+        "n": 217,
+        "see_a_doctor_soon": 0.5990783410138248,
+        "monitor": 0.009216589861751152,
+        "low_concern": 0.3087557603686636,
+        "cant_tell": 0.08294930875576037
+      },
+      "df": {
+        "n": 44,
+        "see_a_doctor_soon": 0.5,
+        "monitor": 0.022727272727272728,
+        "low_concern": 0.3181818181818182,
+        "cant_tell": 0.1590909090909091
+      },
+      "mel": {
+        "n": 171,
+        "see_a_doctor_soon": 0.9590643274853801,
+        "monitor": 0.0,
+        "low_concern": 0.04093567251461988,
+        "cant_tell": 0.0
+      },
+      "nv": {
+        "n": 908,
+        "see_a_doctor_soon": 0.3788546255506608,
+        "monitor": 0.0,
+        "low_concern": 0.5814977973568282,
+        "cant_tell": 0.039647577092511016
+      },
+      "vasc": {
+        "n": 35,
+        "see_a_doctor_soon": 0.4,
+        "monitor": 0.37142857142857144,
+        "low_concern": 0.05714285714285714,
+        "cant_tell": 0.17142857142857143
+      }
+    }
+  },
+  "by_fitzpatrick": {
+    "unknown": {
+      "n": 1511,
+      "quality_pass_rate": 0.9953673064195897,
+      "urgent_told_see_doctor": 0.9621212121212122,
+      "must_flag_told_low_concern": 0.029315960912052116,
+      "melanoma_told_low_concern": 0.04093567251461988,
+      "abstain_rate": 0.048312375909993384,
+      "n_melanoma": 171
+    }
+  },
+  "notes": "SCC has no HAM10000 class; it counts as must-flag. Fitzpatrick groups use model-only outcomes."
+}
